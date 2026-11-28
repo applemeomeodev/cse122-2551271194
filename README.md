@@ -102,16 +102,17 @@ Mỗi bài rèn một nhóm kỹ năng, đi từ trang web tĩnh đơn giản đ
 CSE122-BTTH/
 ├── index.html              # Trang mục lục
 ├── README.md
-├── Anh/                    # Ảnh minh họa theo từng bài (Anh/BaiXX/)
 ├── chuong1-html5/          # Bài 1 – 11
-│   └── bai01/
+│   └── bai1/
 │       ├── bai1.html
-│       └── style.css
+│       ├── style.css
+│       └── Anh/            # Ảnh của bài (nếu có)
 ├── chuong2-javascript/     # Bài 12 – 17
 │   └── bai12/
 │       ├── bai12.html
 │       ├── style.css
-│       └── script.js
+│       ├── script.js
+│       └── Anh/
 ├── chuong3-css3/           # Bài 18 – 24
 └── chuong4-bootstrap/      # Bài 25 – 30 (Bootstrap 5.3.3 qua CDN)
 ```
@@ -138,7 +139,7 @@ Cài extension **Live Server** trong VS Code, chuột phải `index.html` → **
 
 ## 🖼️ Nguồn ảnh
 
-Ảnh minh họa lấy từ bộ tư liệu bài giảng của CSE.TLU và Wikimedia Commons (giấy phép CC BY / CC BY-SA / Public domain). Ảnh nằm trong thư mục `Anh/BaiXX/` tương ứng với từng bài.
+Ảnh minh họa lấy từ bộ tư liệu bài giảng của CSE.TLU và Wikimedia Commons (giấy phép CC BY / CC BY-SA / Public domain). Ảnh nằm trong thư mục `Anh/` bên trong từng thư mục bài (ví dụ `chuong1-html5/bai11/Anh/`).
 
 ---
 
