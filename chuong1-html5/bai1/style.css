@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Times New Roman", Times, Georgia, serif;
+  background: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 16px;
+}
+
+main.khung-bai {
+  background: #FFFDE7;
+  border: 1px solid #9E9E9E;
+  width: 100%;
+  max-width: 900px;
+  padding: 32px 24px 48px;
+  text-align: center;
+}
+
+header h1 {
+  background: #FFD9E6;
+  color: #D40000;
+  font-weight: bold;
+  font-size: clamp(28px, 5vw, 42px);
+  letter-spacing: 2px;
+  padding: 18px 12px;
+  margin-bottom: 40px;
+}
+
+section.kho-tho p {
+  font-style: italic;
+  font-weight: bold;
+  font-size: clamp(18px, 3vw, 24px);
+  line-height: 2;
+}
+
+section.kho-xanh p {
+  color: #0033CC;
+}
+
+section.kho-do p {
+  color: #D40000;
+}
+
+hr.ngan-kho {
+  border: none;
+  border-top: 2px solid #0033CC;
+  width: 55%;
+  margin: 28px auto;
+}
+
+@media (max-width: 480px) {
+  main.khung-bai {
+    padding: 20px 12px 32px;
+  }
+
+  header h1 {
+    margin-bottom: 24px;
+  }
+
+  hr.ngan-kho {
+    width: 70%;
+    margin: 20px auto;
+  }
+}
