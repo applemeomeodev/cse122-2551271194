@@ -9,7 +9,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-🔗 **[Xem demo trực tuyến](https://applemeomeodev.github.io/CSE122-BTTH/)**
+🔗 **[Xem demo trực tuyến](https://applemeomeodev.github.io/cse122-2551271194/)**
 
 </div>
 
@@ -48,71 +48,76 @@ Mỗi bài rèn một nhóm kỹ năng, đi từ trang web tĩnh đơn giản đ
 
 | Bài | Nội dung | Mã nguồn | Xong |
 |:---:|---|:---:|:---:|
-| 1 | Trang thơ "Bốn mùa" | [bai01](chuong1-html5/bai01) | ⬜ |
-| 2 | Trang quảng cáo tour du lịch | [bai02](chuong1-html5/bai02) | ⬜ |
-| 3 | Trang giới thiệu Vịnh Hạ Long | [bai03](chuong1-html5/bai03) | ⬜ |
-| 4 | Trang giới thiệu thành phố Đà Nẵng | [bai04](chuong1-html5/bai04) | ⬜ |
-| 5 | Trang công ty hoa tươi | [bai05](chuong1-html5/bai05) | ⬜ |
-| 6 | Bảng danh sách món ăn | [bai06](chuong1-html5/bai06) | ⬜ |
-| 7 | Trang khuyến mãi sản phẩm | [bai07](chuong1-html5/bai07) | ⬜ |
-| 8 | Trang tin nhiều chuyên mục | [bai08](chuong1-html5/bai08) | ⬜ |
-| 9 | Trang hồ sơ cá nhân (CV) | [bai09](chuong1-html5/bai09) | ⬜ |
-| 10 | Trang liên hệ (biểu mẫu HTML) | [bai10](chuong1-html5/bai10) | ⬜ |
-| 11 | Thư viện ảnh (figure / figcaption) | [bai11](chuong1-html5/bai11) | ⬜ |
+| 1 | Trang thơ "Bốn mùa" | [bai01](ex01) | ⬜ |
+| 2 | Trang quảng cáo tour du lịch | [bai02](ex02) | ⬜ |
+| 3 | Trang giới thiệu Vịnh Hạ Long | [bai03](ex03) | ⬜ |
+| 4 | Trang giới thiệu thành phố Đà Nẵng | [bai04](ex04) | ⬜ |
+| 5 | Trang công ty hoa tươi | [bai05](ex05) | ⬜ |
+| 6 | Bảng danh sách món ăn | [bai06](ex06) | ⬜ |
+| 7 | Trang khuyến mãi sản phẩm | [bai07](ex07) | ⬜ |
+| 8 | Trang tin nhiều chuyên mục | [bai08](ex08) | ⬜ |
+| 9 | Trang hồ sơ cá nhân (CV) | [bai09](ex09) | ⬜ |
+| 10 | Trang liên hệ (biểu mẫu HTML) | [bai10](ex10) | ⬜ |
+| 11 | Thư viện ảnh (figure / figcaption) | [bai11](ex11) | ⬜ |
 
 ### Chương 2 · JavaScript
 
 | Bài | Nội dung | Mã nguồn | Xong |
 |:---:|---|:---:|:---:|
-| 12 | In lịch | [bai12](chuong2-javascript/bai12) | ⬜ |
-| 13 | Đồng hồ số | [bai13](chuong2-javascript/bai13) | ⬜ |
-| 14 | Trang 6 kỳ quan thiên nhiên Việt Nam | [bai14](chuong2-javascript/bai14) | ⬜ |
-| 15 | Máy tính đơn giản | [bai15](chuong2-javascript/bai15) | ⬜ |
-| 16 | Danh sách việc cần làm (To-do) | [bai16](chuong2-javascript/bai16) | ⬜ |
-| 17 | Kiểm tra biểu mẫu bằng JavaScript | [bai17](chuong2-javascript/bai17) | ⬜ |
+| 12 | In lịch | [bai12](ex12) | ⬜ |
+| 13 | Đồng hồ số | [bai13](ex13) | ⬜ |
+| 14 | Trang 6 kỳ quan thiên nhiên Việt Nam | [bai14](ex14) | ⬜ |
+| 15 | Máy tính đơn giản | [bai15](ex15) | ⬜ |
+| 16 | Danh sách việc cần làm (To-do) | [bai16](ex16) | ⬜ |
+| 17 | Kiểm tra biểu mẫu bằng JavaScript | [bai17](ex17) | ⬜ |
 
 ### Chương 3 · CSS3: Bố cục & hiệu ứng nâng cao
 
 | Bài | Nội dung | Mã nguồn | Xong |
 |:---:|---|:---:|:---:|
-| 18 | Trang bài viết kèm danh sách | [bai18](chuong3-css3/bai18) | ⬜ |
-| 19 | Trang giới thiệu địa danh | [bai19](chuong3-css3/bai19) | ⬜ |
-| 20 | Hiệu ứng ảnh với CSS Filter | [bai20](chuong3-css3/bai20) | ⬜ |
-| 21 | Bố cục trang 4 vùng | [bai21](chuong3-css3/bai21) | ⬜ |
-| 22 | Chế độ Sáng / Tối (CSS Variables + JS) | [bai22](chuong3-css3/bai22) | ⬜ |
-| 23 | Thư viện ảnh hiệu ứng Hover | [bai23](chuong3-css3/bai23) | ⬜ |
-| 24 | Bảng giá 3 gói (Pricing) | [bai24](chuong3-css3/bai24) | ⬜ |
+| 18 | Trang bài viết kèm danh sách | [bai18](ex18) | ⬜ |
+| 19 | Trang giới thiệu địa danh | [bai19](ex19) | ⬜ |
+| 20 | Hiệu ứng ảnh với CSS Filter | [bai20](ex20) | ⬜ |
+| 21 | Bố cục trang 4 vùng | [bai21](ex21) | ⬜ |
+| 22 | Chế độ Sáng / Tối (CSS Variables + JS) | [bai22](ex22) | ⬜ |
+| 23 | Thư viện ảnh hiệu ứng Hover | [bai23](ex23) | ⬜ |
+| 24 | Bảng giá 3 gói (Pricing) | [bai24](ex24) | ⬜ |
 
 ### Chương 4 · Bootstrap 5
 
 | Bài | Nội dung | Mã nguồn | Xong |
 |:---:|---|:---:|:---:|
-| 25 | Trang du lịch với Navbar & Grid | [bai25](chuong4-bootstrap/bai25) | ⬜ |
-| 26 | Form đăng ký với Bootstrap | [bai26](chuong4-bootstrap/bai26) | ⬜ |
-| 27 | Trang sản phẩm với Card, Modal & Accordion | [bai27](chuong4-bootstrap/bai27) | ⬜ |
-| 28 | Carousel & Tabs | [bai28](chuong4-bootstrap/bai28) | ⬜ |
-| 29 | Bảng dữ liệu & Phân trang | [bai29](chuong4-bootstrap/bai29) | ⬜ |
-| 30 | Bảng điều khiển (Dashboard) | [bai30](chuong4-bootstrap/bai30) | ⬜ |
+| 25 | Trang du lịch với Navbar & Grid | [bai25](ex25) | ⬜ |
+| 26 | Form đăng ký với Bootstrap | [bai26](ex26) | ⬜ |
+| 27 | Trang sản phẩm với Card, Modal & Accordion | [bai27](ex27) | ⬜ |
+| 28 | Carousel & Tabs | [bai28](ex28) | ⬜ |
+| 29 | Bảng dữ liệu & Phân trang | [bai29](ex29) | ⬜ |
+| 30 | Bảng điều khiển (Dashboard) | [bai30](ex30) | ⬜ |
 
 ---
 
 ## 🗂️ Cấu trúc thư mục
 
 ```
-CSE122-BTTH/
+cse122-2551271194/
 ├── index.html              # Trang mục lục
 ├── README.md
-├── chuong1-html5/          # Bài 1 – 11
-│   └── bai1/
-│       ├── bai1.html
+├── ex01/                   # Bài 1
+│   ├── index.html
+│   └── css/
 │       └── style.css
-├── chuong2-javascript/     # Bài 12 – 17
-│   └── bai12/
-│       ├── bai12.html
-│       ├── style.css
+├── ex06/                   # Bài 6 (bài có ảnh)
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── images/
+├── ex12/                   # Bài 12 (bài có JavaScript)
+│   ├── index.html
+│   ├── css/
+│   │   └── style.css
+│   └── js/
 │       └── script.js
-├── chuong3-css3/           # Bài 18 – 24
-└── chuong4-bootstrap/      # Bài 25 – 30 (Bootstrap 5.3.3 qua CDN)
+└── ...                     # ex01 – ex30, mỗi bài một thư mục
 ```
 
 ---
@@ -126,8 +131,8 @@ Tải repo về, mở `index.html` bằng trình duyệt rồi bấm vào từng
 **Cách 2: Dùng Live Server (khuyên dùng)**
 
 ```bash
-git clone https://github.com/applemeomeodev/CSE122-BTTH.git
-cd CSE122-BTTH
+git clone https://github.com/applemeomeodev/cse122-2551271194.git
+cd cse122-2551271194
 code .
 ```
 
@@ -137,7 +142,7 @@ Cài extension **Live Server** trong VS Code, chuột phải `index.html` → **
 
 ## 🖼️ Nguồn ảnh
 
-Ảnh minh họa lấy từ bộ tư liệu bài giảng của CSE.TLU và Wikimedia Commons (giấy phép CC BY / CC BY-SA / Public domain). Ảnh không kèm trong repo; khi làm bài, copy bộ ảnh tương ứng từ tư liệu đề bài vào thư mục `Anh/` của bài đó.
+Ảnh minh họa lấy từ bộ tư liệu bài giảng của CSE.TLU và Wikimedia Commons (giấy phép CC BY / CC BY-SA / Public domain). Ảnh của bài nào nằm trong thư mục `images/` của bài đó (`exNN/images/`), nạp bằng đường dẫn tương đối từ `index.html`.
 
 ---
 
