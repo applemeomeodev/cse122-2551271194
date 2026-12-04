@@ -1,0 +1,97 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #222222;
+}
+
+.trang {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+/* Tiêu đề 2 dòng: in hoa, màu xanh da trời, căn giữa */
+header h1 {
+  margin: 0 0 14px;
+  font-size: 1.7rem;
+  line-height: 1.25;
+  text-align: center;
+  text-transform: uppercase;
+  color: #1565c0;
+}
+
+header h1 span {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.95rem;
+}
+
+/* Ảnh thành phố: bo góc, căn giữa, rộng 100% */
+.anh-thanh-pho {
+  margin: 0 0 16px;
+}
+
+.anh-thanh-pho img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 6;
+  object-fit: cover;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+/* Đoạn văn: căn đều hai bên */
+article p {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+/* Chữ cái đầu mỗi đoạn: drop cap màu đỏ */
+article p::first-letter {
+  float: left;
+  padding-right: 6px;
+  font-size: 2.8em;
+  font-weight: bold;
+  line-height: 0.85;
+  color: #c62828;
+}
+
+/* Tên riêng in đậm */
+strong {
+  font-weight: bold;
+}
+
+/* Thanh tiêu đề phụ: nền xanh, chữ trắng, căn phải */
+.thanh-phu {
+  margin: 0 0 14px;
+  padding: 6px 12px;
+  background: #1565c0;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: normal;
+  text-align: right;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.35rem;
+  }
+
+  .anh-thanh-pho img {
+    aspect-ratio: 16 / 9;
+  }
+
+  article p {
+    font-size: 14px;
+  }
+}

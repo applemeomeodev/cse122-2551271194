@@ -18,8 +18,8 @@ main.khung-bai {
   background: #FFFDE7;
   border: 1px solid #9E9E9E;
   width: 100%;
-  max-width: 900px;
-  padding: 32px 24px 48px;
+  max-width: 720px;
+  padding: 24px 24px 36px;
   text-align: center;
 }
 
@@ -27,17 +27,16 @@ header h1 {
   background: #FFD9E6;
   color: #D40000;
   font-weight: bold;
-  font-size: clamp(28px, 5vw, 42px);
-  letter-spacing: 2px;
-  padding: 18px 12px;
-  margin-bottom: 40px;
+  font-size: clamp(26px, 4.5vw, 36px);
+  letter-spacing: 1px;
+  padding: 10px 12px;
+  margin-bottom: 24px;
 }
 
 section.kho-tho p {
   font-style: italic;
-  font-weight: bold;
-  font-size: clamp(18px, 3vw, 24px);
-  line-height: 2;
+  font-size: clamp(16px, 2.4vw, 20px);
+  line-height: 1.6;
 }
 
 section.kho-xanh p {
@@ -50,22 +49,22 @@ section.kho-do p {
 
 hr.ngan-kho {
   border: none;
-  border-top: 2px solid #0033CC;
+  border-top: 1px solid #0033CC;
   width: 55%;
-  margin: 28px auto;
+  margin: 20px auto;
 }
 
 @media (max-width: 480px) {
   main.khung-bai {
-    padding: 20px 12px 32px;
+    padding: 16px 12px 24px;
   }
 
   header h1 {
-    margin-bottom: 24px;
+    margin-bottom: 18px;
   }
 
   hr.ngan-kho {
     width: 70%;
-    margin: 20px auto;
+    margin: 16px auto;
   }
 }

@@ -1,0 +1,83 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Giao diện tối: nền #0F172A, chữ #E2E8F0 */
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px 24px 40px;
+  background: #0f172a;
+  color: #e2e8f0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Tiêu đề và mô tả đầu trang: căn giữa */
+.dau-trang {
+  max-width: 960px;
+  margin: 0 auto 24px;
+  text-align: center;
+}
+
+.dau-trang h1 {
+  margin: 0 0 6px;
+  font-size: 1.6rem;
+  color: #e2e8f0;
+}
+
+.dau-trang p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+/* Lưới ảnh: 3 cột, gap 18px (CSS Grid) */
+.luoi-anh {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+/* Mỗi ảnh nằm trong figure: nền #1E293B, bo góc */
+figure {
+  margin: 0;
+  background: #1e293b;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Các ảnh cùng chiều cao nhờ aspect-ratio + object-fit: cover */
+figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* Chú thích nằm dưới mỗi ảnh: chữ #CBD5E1, cỡ 13px */
+figcaption {
+  padding: 10px 12px;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+/* Responsive: máy tính bảng 2 cột, điện thoại 1 cột */
+@media (max-width: 800px) {
+  .luoi-anh {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 520px) {
+  body {
+    padding: 24px 16px 32px;
+  }
+
+  .luoi-anh {
+    grid-template-columns: 1fr;
+  }
+}

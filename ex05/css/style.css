@@ -1,0 +1,94 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #222222;
+}
+
+/* Bố cục 2 cột: ảnh bên trái, nội dung bên phải (CSS Grid) */
+.trang {
+  display: grid;
+  grid-template-columns: 1fr 1.7fr;
+  gap: 24px;
+  align-items: center;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.cot-trai img {
+  display: block;
+  width: 100%;
+  max-width: 240px;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+/* Tiêu đề công ty: hồng đậm, căn giữa */
+header h1 {
+  margin: 0 0 18px;
+  font-size: 1.6rem;
+  text-align: center;
+  color: #c2185b;
+}
+
+/* Tên mục: nền hồng, in đậm */
+h2 {
+  display: inline-block;
+  margin: 0 0 10px;
+  padding: 3px 10px;
+  background: #ffc0cb;
+  font-size: 0.95rem;
+  font-weight: bold;
+}
+
+section {
+  margin-bottom: 14px;
+}
+
+ul {
+  margin: 0;
+  padding-left: 26px;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* Mục 1: bullet hình vuông (■) */
+.ds-vuong {
+  list-style-type: square;
+}
+
+/* Mục 2: bullet tròn rỗng (○) */
+.ds-tron {
+  list-style-type: circle;
+}
+
+/* Dòng bản quyền: xanh, gạch chân, căn giữa */
+footer {
+  margin-top: 16px;
+  text-align: center;
+  font-size: 14px;
+}
+
+footer a {
+  color: #0000ee;
+  text-decoration: underline;
+}
+
+/* Responsive: màn hình hẹp thì xếp thành 1 cột */
+@media (max-width: 600px) {
+  .trang {
+    grid-template-columns: 1fr;
+  }
+
+  .cot-trai img {
+    max-width: 180px;
+  }
+}

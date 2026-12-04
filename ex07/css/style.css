@@ -1,0 +1,122 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: #eceff1;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333333;
+}
+
+.trang {
+  max-width: 820px;
+  margin: 0 auto;
+  background: #ffffff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Dải tiêu đề: nền đỏ, chữ trắng, căn giữa */
+.dai-tieu-de {
+  margin: 0;
+  padding: 14px 16px;
+  background: #c8102e;
+  color: #ffffff;
+  font-size: 1.3rem;
+  text-align: center;
+}
+
+/* Dải phụ: nền hồng nhạt, chữ đỏ, in đậm, căn giữa */
+.dai-phu {
+  margin: 0;
+  padding: 8px 16px;
+  background: #fbe3e8;
+  color: #c8102e;
+  font-size: 0.85rem;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Thân bài 2 cột (CSS Grid) có vạch phân cách dọc */
+.than-bai {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  padding: 16px 20px 24px;
+  min-height: 340px;
+}
+
+/* Cột trái nằm cột 1, căn xuống đáy; cột phải nằm cột 2 */
+.cot-trai {
+  grid-column: 1;
+  grid-row: 1;
+  align-self: end;
+  padding-right: 16px;
+}
+
+.cot-phai {
+  grid-column: 2;
+  grid-row: 1;
+  padding-left: 16px;
+  border-left: 1px solid #e0e0e0;
+}
+
+/* Tiêu đề mục: màu đỏ, có ký hiệu □ */
+h2 {
+  margin: 0 0 6px;
+  color: #c8102e;
+  font-size: 0.85rem;
+}
+
+section {
+  margin-bottom: 14px;
+}
+
+ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+/* Ảnh sản phẩm: góc phải trên (float) */
+.anh-san-pham {
+  float: right;
+  width: 46%;
+  margin: 0 0 8px 12px;
+}
+
+.anh-san-pham img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Responsive: màn hình hẹp thì xếp 1 cột */
+@media (max-width: 600px) {
+  .than-bai {
+    grid-template-columns: 1fr;
+    min-height: 0;
+  }
+
+  .cot-trai,
+  .cot-phai {
+    grid-column: 1;
+    grid-row: auto;
+    padding: 0;
+    border-left: none;
+  }
+
+  .cot-trai {
+    margin-top: 6px;
+    padding-top: 12px;
+    border-top: 1px solid #e0e0e0;
+  }
+
+  .anh-san-pham {
+    width: 40%;
+  }
+}

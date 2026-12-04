@@ -1,0 +1,156 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 32px 16px;
+  background: #eef2f6;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #334155;
+}
+
+/* Thẻ form: nền trắng, bóng đổ, bo góc 12px */
+.the-form {
+  max-width: 640px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* Tiêu đề form: nền #0f766e, chữ trắng, kèm mô tả nhỏ */
+.tieu-de-form {
+  padding: 22px 28px;
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.tieu-de-form h1 {
+  margin: 0 0 4px;
+  font-size: 1.5rem;
+}
+
+.tieu-de-form p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+/* Form: lưới 2 cột cho các ô ngắn */
+.form-lien-he {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 20px;
+  padding: 24px 28px 28px;
+}
+
+.o-day-du {
+  grid-column: 1 / -1;
+}
+
+/* Nhãn: chữ #334155, in đậm, cỡ nhỏ */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  color: #334155;
+}
+
+/* Ô nhập, select, textarea: viền #cbd5e1, bo góc */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+select,
+textarea {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1e293b;
+  font: inherit;
+  font-size: 0.9rem;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #0f766e;
+  outline-offset: 1px;
+  border-color: #0f766e;
+}
+
+/* Checkbox đồng ý */
+.dong-y {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.dong-y input {
+  width: 16px;
+  height: 16px;
+  accent-color: #0f766e;
+}
+
+.dong-y label {
+  margin: 0;
+  font-weight: normal;
+}
+
+/* Hai nút */
+.nhom-nut {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+button {
+  padding: 11px 22px;
+  border: none;
+  border-radius: 8px;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+/* Nút gửi nổi bật: nền #0f766e, chữ trắng */
+.nut-gui {
+  background: #0f766e;
+  color: #ffffff;
+}
+
+.nut-gui:hover {
+  background: #0b5c56;
+}
+
+/* Nút nhập lại màu nhạt: nền #e2e8f0 */
+.nut-nhap-lai {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.nut-nhap-lai:hover {
+  background: #cbd5e1;
+}
+
+/* Responsive: màn hình hẹp thì xếp 1 cột */
+@media (max-width: 600px) {
+  .form-lien-he {
+    grid-template-columns: 1fr;
+    padding: 20px;
+  }
+
+  .tieu-de-form {
+    padding: 18px 20px;
+  }
+}

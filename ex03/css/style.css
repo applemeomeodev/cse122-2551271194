@@ -1,0 +1,101 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Nền trang: dải màu xanh biển (gradient), phủ toàn trang */
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 32px 16px;
+  font-family: Georgia, "Times New Roman", serif;
+  background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+  background-attachment: fixed;
+}
+
+/* Khung nội dung 1 cột */
+.trang {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 24px 28px 28px;
+  background: #f7fbfd;
+  border-radius: 14px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+}
+
+/* Tiêu đề: in đậm, căn giữa, màu #0b3d5c */
+header h1 {
+  margin: 0 0 16px;
+  font-size: 1.5rem;
+  font-weight: bold;
+  line-height: 1.3;
+  text-align: center;
+  color: #0b3d5c;
+}
+
+/* Đoạn mở đầu: khối nền xanh đậm, chữ trắng, in nghiêng, bo góc */
+.mo-dau {
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  background: #0b3d5c;
+  color: #ffffff;
+  border-radius: 8px;
+}
+
+.mo-dau p {
+  margin: 0;
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.6;
+}
+
+/* Hai đoạn thân: căn đều hai bên */
+.than-bai p {
+  margin: 0 0 10px;
+  font-size: 14px;
+  line-height: 1.7;
+  text-align: justify;
+}
+
+/* Chữ cái đầu (drop cap) tô đậm màu xanh */
+.than-bai p::first-letter {
+  float: left;
+  padding-right: 6px;
+  font-size: 3em;
+  font-weight: bold;
+  line-height: 0.85;
+  color: #0b3d5c;
+}
+
+/* Ảnh chèn nổi bên phải, bo góc 8px */
+.anh-minh-hoa {
+  float: right;
+  width: 34%;
+  margin: 4px 0 10px 18px;
+}
+
+.anh-minh-hoa img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Responsive: màn hình hẹp thì ảnh nằm trên, rộng 100% */
+@media (max-width: 600px) {
+  .trang {
+    padding: 18px 16px 22px;
+  }
+
+  header h1 {
+    font-size: 1.25rem;
+  }
+
+  .anh-minh-hoa {
+    float: none;
+    width: 100%;
+    margin: 0 0 14px;
+  }
+}
