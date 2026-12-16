@@ -6,7 +6,8 @@ const resultView = document.querySelector('#result');
 // Phân tích biểu thức đệ quy, không dùng eval/Function; ưu tiên × ÷ trước + −.
 function calculate(source) {
   const input = source.replaceAll('×','*').replaceAll('÷','/').replaceAll('−','-');
-  const tokens = input.match(/(?:\d+(?:\.\d*)?|\.\d+)|[()+*/%\-]/g) || [];
+  // Kết quả rất nhỏ/lớn có thể được Number viết thành 1e-9 hoặc 1e+24.
+  const tokens = input.match(/(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?|[()+*/%\-]/gi) || [];
   if (tokens.join('') !== input || !tokens.length) throw new Error('Biểu thức không hợp lệ');
   let position = 0;
   function primary() {
@@ -19,7 +20,7 @@ function calculate(source) {
       if (tokens[position++] !== ')') throw new Error('Thiếu dấu ngoặc đóng');
     } else {
       const token = tokens[position++];
-      if (!token || !/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(token)) throw new Error('Thiếu số');
+      if (!token || !/^(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(token)) throw new Error('Thiếu số');
       value = Number(token);
     }
     while (tokens[position] === '%') { position++; value /= 100; }

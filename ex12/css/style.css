@@ -68,7 +68,11 @@ body {
   border:1px solid #ccc;
   border-radius:16px;
   text-align:center;
-  padding:28px
+  padding:28px;
+  min-height:320px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center
 }
 .year {
   color:#c62828;
@@ -102,7 +106,8 @@ body {
   grid-template-columns:repeat(3,minmax(0,1fr)) 110px;
   gap:30px;
   align-items:end;
-  font-family:Arial,sans-serif
+  font-family:Arial,sans-serif;
+  font-size:24px
 }
 .date-form label {
   display:block;
@@ -116,14 +121,22 @@ body {
   border:1px solid #bbb;
   border-radius:7px;
   padding:7px;
-  color:#111
+  color:#111;
+  min-width:0;
+  appearance:textfield;
+  -moz-appearance:textfield
+}
+.date-form input::-webkit-inner-spin-button,.date-form input::-webkit-outer-spin-button {
+  appearance:none;
+  margin:0
 }
 .date-form button {
   border:0;
   border-radius:8px;
   background:#546e7a;
   color:#fff;
-  padding:12px
+  padding:12px;
+  min-height:80px
 }
 .error {
   color:#c62828;
@@ -140,10 +153,12 @@ body {
   .date-form {
     grid-template-columns:repeat(3,minmax(0,1fr));
     gap:12px;
-    padding:14px
+    padding:14px;
+    font-size:18px
   }
   .date-form button {
-    grid-column:1/-1
+    grid-column:1/-1;
+    min-height:48px
   }
   .date-form label {
     font-size:18px
