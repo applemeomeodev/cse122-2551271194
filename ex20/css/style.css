@@ -1,0 +1,174 @@
+/* Bài 20: Hiệu ứng ảnh với CSS Filter. Bố cục responsive, không dùng bảng để dàn trang. */
+* {
+  box-sizing:border-box
+}
+body {
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:#1e293b;
+  line-height:1.6
+}
+button,input,select,textarea {
+  font:inherit
+}
+button {
+  cursor:pointer
+}
+button:disabled {
+  cursor:default
+}
+img {
+  max-width:100%;
+  display:block
+}
+h1,h2,h3,p {
+  margin-top:0
+}
+a {
+  color:inherit
+}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {
+  outline:3px solid #60a5fa;
+  outline-offset:3px
+}
+.sr-only {
+  position:absolute;
+  width:1px;
+  height:1px;
+  padding:0;
+  overflow:hidden;
+  clip:rect(0,0,0,0);
+  white-space:nowrap;
+  border:0
+}
+[hidden] {
+  display:none!important
+}
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation-duration:.01ms!important;
+    transition-duration:.01ms!important;
+    scroll-behavior:auto!important
+  }
+}
+body {
+  background:#101518;
+  color:#fff;
+  min-height:100vh;
+  padding:35px 20px
+}
+.effects-app {
+  max-width:1160px;
+  margin:auto
+}
+.image-frame {
+  background:#1c2226;
+  border-radius:12px;
+  max-width:620px;
+  margin:0 auto 34px;
+  padding:28px;
+  text-align:center
+}
+.image-frame img {
+  margin:0 auto;
+  max-width:100%;
+  height:280px;
+  width:100%;
+  object-fit:contain;
+  transition:filter .3s,transform .3s,opacity .3s
+}
+.image-frame figcaption {
+  font-size:38px;
+  font-style:italic;
+  font-weight:bold;
+  background:linear-gradient(90deg,#f8e791,#c3951b);
+  background-clip:text;
+  -webkit-background-clip:text;
+  color:transparent;
+  margin-top:12px
+}
+.effects {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px
+}
+.effects button {
+  border:1px solid #3c484e;
+  background:#232b30;
+  color:#eee;
+  padding:9px 18px;
+  border-radius:9px;
+  font-size:20px
+}
+.effects button.active {
+  background:#0d6efd;
+  border-color:#0d6efd
+}
+.gray {
+  filter:grayscale(1)
+}
+.xray {
+  filter:grayscale(1) invert(1)
+}
+.invert {
+  filter:invert(1)
+}
+.fliph {
+  transform:scaleX(-1)
+}
+.flipv {
+  transform:scaleY(-1)
+}
+.glow {
+  filter:drop-shadow(0 0 14px #ffff80)
+}
+.shadow {
+  filter:drop-shadow(5px 7px 4px #000)
+}
+.bold-shadow {
+  filter:drop-shadow(10px 12px 2px #000) drop-shadow(-3px -3px 2px #000)
+}
+.dropshadow {
+  filter:drop-shadow(8px 8px 6px #eab308)
+}
+.blur {
+  filter:blur(3px)
+}
+.wave {
+  filter:url('#wave-filter')
+}
+.mask {
+  mask-image:radial-gradient(ellipse,#000 30%,transparent 72%);
+  -webkit-mask-image:radial-gradient(ellipse,#000 30%,transparent 72%)
+}
+.alpha {
+  opacity:.4
+}
+.filter-definitions {
+  position:absolute;
+  width:0;
+  height:0;
+  overflow:hidden
+}
+@media(max-width:560px) {
+  body {
+    padding:22px 16px
+  }
+  .image-frame {
+    padding:22px 15px
+  }
+  .image-frame img {
+    height:230px
+  }
+  .image-frame figcaption {
+    font-size:30px
+  }
+  .effects {
+    gap:9px
+  }
+  .effects button {
+    padding:8px 13px;
+    font-size:17px
+  }
+}

@@ -64,35 +64,35 @@ Mỗi bài rèn một nhóm kỹ năng, đi từ trang web tĩnh đơn giản đ
 
 | Bài | Nội dung | Mã nguồn | Xong |
 |:---:|---|:---:|:---:|
-| 12 | In lịch | [bai12](ex12) | ⬜ |
-| 13 | Đồng hồ số | [bai13](ex13) | ⬜ |
-| 14 | Trang 6 kỳ quan thiên nhiên Việt Nam | [bai14](ex14) | ⬜ |
-| 15 | Máy tính đơn giản | [bai15](ex15) | ⬜ |
-| 16 | Danh sách việc cần làm (To-do) | [bai16](ex16) | ⬜ |
-| 17 | Kiểm tra biểu mẫu bằng JavaScript | [bai17](ex17) | ⬜ |
+| 12 | In lịch | [bai12](ex12) | ✅ |
+| 13 | Đồng hồ số | [bai13](ex13) | ✅ |
+| 14 | Trang 6 kỳ quan thiên nhiên Việt Nam | [bai14](ex14) | ✅ |
+| 15 | Máy tính đơn giản | [bai15](ex15) | ✅ |
+| 16 | Danh sách việc cần làm (To-do) | [bai16](ex16) | ✅ |
+| 17 | Kiểm tra biểu mẫu bằng JavaScript | [bai17](ex17) | ✅ |
 
 ### Chương 3 · CSS3: Bố cục & hiệu ứng nâng cao
 
 | Bài | Nội dung | Mã nguồn | Xong |
 |:---:|---|:---:|:---:|
-| 18 | Trang bài viết kèm danh sách | [bai18](ex18) | ⬜ |
-| 19 | Trang giới thiệu địa danh | [bai19](ex19) | ⬜ |
-| 20 | Hiệu ứng ảnh với CSS Filter | [bai20](ex20) | ⬜ |
-| 21 | Bố cục trang 4 vùng | [bai21](ex21) | ⬜ |
-| 22 | Chế độ Sáng / Tối (CSS Variables + JS) | [bai22](ex22) | ⬜ |
-| 23 | Thư viện ảnh hiệu ứng Hover | [bai23](ex23) | ⬜ |
-| 24 | Bảng giá 3 gói (Pricing) | [bai24](ex24) | ⬜ |
+| 18 | Trang bài viết kèm danh sách | [bai18](ex18) | ✅ |
+| 19 | Trang giới thiệu địa danh | [bai19](ex19) | ✅ |
+| 20 | Hiệu ứng ảnh với CSS Filter | [bai20](ex20) | ✅ |
+| 21 | Bố cục trang 4 vùng | [bai21](ex21) | ✅ |
+| 22 | Chế độ Sáng / Tối (CSS Variables + JS) | [bai22](ex22) | ✅ |
+| 23 | Thư viện ảnh hiệu ứng Hover | [bai23](ex23) | ✅ |
+| 24 | Bảng giá 3 gói (Pricing) | [bai24](ex24) | ✅ |
 
 ### Chương 4 · Bootstrap 5
 
 | Bài | Nội dung | Mã nguồn | Xong |
 |:---:|---|:---:|:---:|
-| 25 | Trang du lịch với Navbar & Grid | [bai25](ex25) | ⬜ |
-| 26 | Form đăng ký với Bootstrap | [bai26](ex26) | ⬜ |
-| 27 | Trang sản phẩm với Card, Modal & Accordion | [bai27](ex27) | ⬜ |
-| 28 | Carousel & Tabs | [bai28](ex28) | ⬜ |
-| 29 | Bảng dữ liệu & Phân trang | [bai29](ex29) | ⬜ |
-| 30 | Bảng điều khiển (Dashboard) | [bai30](ex30) | ⬜ |
+| 25 | Trang du lịch với Navbar & Grid | [bai25](ex25) | ✅ |
+| 26 | Form đăng ký với Bootstrap | [bai26](ex26) | ✅ |
+| 27 | Trang sản phẩm với Card, Modal & Accordion | [bai27](ex27) | ✅ |
+| 28 | Carousel & Tabs | [bai28](ex28) | ✅ |
+| 29 | Bảng dữ liệu & Phân trang | [bai29](ex29) | ✅ |
+| 30 | Bảng điều khiển (Dashboard) | [bai30](ex30) | ✅ |
 
 ---
 
@@ -160,3 +160,9 @@ Cài extension **Live Server** trong VS Code, chuột phải `index.html` → **
 ⭐ *Bài tập thực hành môn Lập trình Web · CSE.TLU* ⭐
 
 </div>
+
+## Bài 12–30 đã hoàn thiện
+
+Các bài `ex12/`–`ex30/` đã có mã nguồn, giao diện responsive và tương tác theo đề. Đã kiểm tra trên Chrome ở kích thước 1280×900 và 390×844; kiểm tra đường dẫn tài nguyên và cú pháp JavaScript. Bài 25–30 dùng Bootstrap 5.3.3 qua CDN.
+
+Xem [đối chiếu từng bài, cấu trúc thư mục và quy định nộp video OBS](SUBMISSION.md). Dấu ✅ trong bảng bài tập chỉ xác nhận mã nguồn đã hoàn thiện; video OBS và link YouTube phải được sinh viên tự quay, giải thích và bổ sung khi nộp.

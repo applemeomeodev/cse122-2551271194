@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 16 — Danh sách việc cần làm">
+    <title>
+      Bài 16 — Danh sách việc cần làm
+    </title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer>
+    </script>
+  </head>
+  <body>
+    <main class="todo-app">
+      <header>
+        <h1>
+          Danh sách việc cần làm
+        </h1>
+        <p>
+          Thêm việc mới, đánh dấu hoàn thành hoặc xoá — tất cả bằng JavaScript.
+        </p>
+      </header>
+      <form id="todo-form">
+        <label for="todo-input" class="sr-only">
+          Việc cần làm
+        </label>
+        <input id="todo-input" maxlength="200" placeholder="Nhập việc cần làm..." required autocomplete="off">
+        <button type="submit">
+          Thêm
+        </button>
+      </form>
+      <p id="todo-error" class="error" role="alert">
+      </p>
+      <ul id="todo-list">
+      </ul>
+      <p id="remaining" class="remaining" aria-live="polite">
+      </p>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bài 20 — Hiệu ứng ảnh với CSS Filter">
+    <title>
+      Bài 20 — Hiệu ứng ảnh với CSS Filter
+    </title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer>
+    </script>
+  </head>
+  <body>
+    <main class="effects-app">
+      <h1 class="sr-only">
+        Hiệu ứng ảnh với CSS Filter
+      </h1>
+      <figure class="image-frame">
+        <img id="rose" class="gray" src="images/hoahong.gif" alt="Hoa hồng">
+        <figcaption>
+          Special For You
+        </figcaption>
+      </figure>
+      <div class="effects" role="group" aria-label="Chọn hiệu ứng">
+        <button type="button" data-effect="gray" aria-pressed="true" class="active">
+          Gray
+        </button>
+        <button type="button" data-effect="xray" aria-pressed="false" class="">
+          Xray
+        </button>
+        <button type="button" data-effect="invert" aria-pressed="false" class="">
+          Invert
+        </button>
+        <button type="button" data-effect="fliph" aria-pressed="false" class="">
+          FlipH
+        </button>
+        <button type="button" data-effect="flipv" aria-pressed="false" class="">
+          FlipV
+        </button>
+        <button type="button" data-effect="glow" aria-pressed="false" class="">
+          Glow
+        </button>
+        <button type="button" data-effect="shadow" aria-pressed="false" class="">
+          Shadow
+        </button>
+        <button type="button" data-effect="bold-shadow" aria-pressed="false" class="">
+          Bold Shadow
+        </button>
+        <button type="button" data-effect="dropshadow" aria-pressed="false" class="">
+          DropShadow
+        </button>
+        <button type="button" data-effect="blur" aria-pressed="false" class="">
+          Blur
+        </button>
+        <button type="button" data-effect="wave" aria-pressed="false" class="">
+          Wave
+        </button>
+        <button type="button" data-effect="mask" aria-pressed="false" class="">
+          Mask
+        </button>
+        <button type="button" data-effect="alpha" aria-pressed="false" class="">
+          Alpha
+        </button>
+      </div>
+      <p id="effect-status" class="sr-only" role="status">
+        Hiệu ứng Gray
+      </p>
+    </main>
+    <svg class="filter-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <filter id="wave-filter" x="-20%" y="-20%" width="140%" height="140%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.02 0.08" numOctaves="2" seed="3" result="noise"/>
+          <feDisplacementMap in="SourceGraphic" in2="noise" scale="14" xChannelSelector="R" yChannelSelector="G"/>
+        </filter>
+      </defs>
+    </svg>
+  </body>
+</html>
