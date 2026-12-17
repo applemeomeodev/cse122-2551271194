@@ -30,6 +30,6 @@ fields.forEach(field => {
 form.addEventListener('submit', event => {
   event.preventDefault(); submitted = true; status.textContent = '';
   const results = fields.map(validate);
-  if (results.every(Boolean)) status.textContent = 'Dữ liệu hợp lệ! Đăng ký thành công trong bản minh họa.';
+  if (results.every(Boolean)) status.textContent = 'Thông tin hợp lệ.';
   else fields[results.indexOf(false)].focus();
 });

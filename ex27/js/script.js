@@ -13,5 +13,5 @@ document.querySelector('#detail-modal').addEventListener('show.bs.modal', event 
 });
 document.querySelector('#book-button').addEventListener('click', () => {
   const status = document.querySelector('#booking-status'); status.hidden = false;
-  status.textContent = `Bạn đã chọn ${currentPlace.name}. Đây là thao tác đặt tour minh họa, chưa tạo đặt chỗ thực tế.`;
+  status.textContent = `Đã chọn ${currentPlace.name}.`;
 });
