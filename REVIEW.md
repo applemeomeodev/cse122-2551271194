@@ -1,6 +1,6 @@
 # Rà soát mã nguồn bài 12–30
 
-**Phạm vi đã đối chiếu trực tiếp theo PDF LMS hiện hành: bài 15, 18 và 25.** Bài 15 và 18 được kiểm tra từ cả lời đề, bảng thông số và quy chuẩn thư mục; bài 25 theo đề Bootstrap 6.0.0-alpha.2 cập nhật ngày 10/12/2026.
+**Phạm vi đã đối chiếu trực tiếp theo PDF LMS hiện hành: bài 15, 18 và 25–30.** Bài 15 và 18 được kiểm tra từ cả lời đề, bảng thông số và quy chuẩn thư mục; bài 25 theo đề Bootstrap 6.0.0-alpha.2 cập nhật ngày 10/12/2026.
 
 Các ghi nhận về những bài khác trong phạm vi 12–30 bên dưới dựa trên PDF ZIP ban đầu và kiểm tra chạy trang. Chúng chưa được xác nhận đáp ứng PDF LMS hiện hành. Kiểm tra mã nguồn không bảo đảm điểm chấm hoặc trạng thái phân tích JSON của hệ thống LMS.
 
@@ -34,6 +34,25 @@ Nguồn: [đề bài viết trên LMS](https://vietcodedi.id.vn/student/assignme
 - Card `h-100 shadow-sm`, ảnh cao 180px, tên/mô tả/nút và footer theo đề mới.
 - Đã kiểm tra tải CDN thật, Drawer mở/đóng bằng chuột, chạm và Escape; bố cục ở 320, 390, 767, 768, 1023, 1024 và 1280px.
 
+## Bài 26–30 — PDF LMS Bootstrap 6 hiện hành
+
+- Đã đọc từng PDF LMS; chuyển toàn bộ CSS và JS bundle sang Bootstrap 6.0.0-alpha.2/module. Loại bỏ lớp và cấu trúc Bootstrap 5 không còn phù hợp.
+- Bài 26: khung 720px, form-field, row g-5/md:col-6, form-control cho select, radio/check, nội dung và thông báo theo đề.
+- Bài 27: Dialog gốc với show.bs.dialog và data-title/data-info; details/summary accordion, ảnh 175px và nội dung đúng đề.
+- Bài 28: Carousel overlay/scroll-snap, ảnh 360px, điều khiển và caption mới; Tab data-bs-toggle=tab, nội dung PDF và container 900px.
+- Bài 29: năm bản ghi đúng PDF, huy hiệu học kỳ và theme-*, đầu bảng chế độ tối; phân trang minh họa ba trang, có chuyển active theo phần khuyến khích. Không dùng dữ liệu 42 bản ghi của bản cũ.
+- Bài 30: sidebar 230px, KPI và progress 80/75/25/78%, danh sách chương 100/85/70/50%; không còn phần xuất CSV ngoài đề.
+- README riêng có yêu cầu, cấu trúc, cách chạy và tác giả/liên hệ cho từng bài.
+- Kiểm tra CDN thật, nội dung và tương tác ở 1280, 1024, 768, 767, 390, 375, 320px; có thử chạm dialog/carousel/tabs, không lỗi JavaScript hoặc tràn ngang. Bảng bài 29 cuộn ngang trong vùng bảng trên điện thoại.
+
+## Bài 1–11 — tài liệu và lỗi đã có nhận xét cụ thể
+
+- Bổ sung 11 README riêng, có nội dung từng bài, danh sách tệp, cách mở, tác giả Trương Quốc Nhật, MSSV và liên hệ GitHub.
+- Sửa cột bài 7: ảnh và hai mục đầu ở cột trái; cách thức nhận giải ở cột phải.
+- Sửa bài 8: ảnh rộng 140px giữ tỉ lệ; mỗi chuyên mục có một liên kết về đầu trang; bỏ bài Du lịch thêm ngoài yêu cầu đã nhận xét.
+- Kiểm tra ảnh, metadata và không tràn ngang ở 1280, 700, 390, 320px. Các thay đổi được commit riêng theo bài và hạng mục; giữ nguyên lịch sử cũ.
+- Đây không phải xác nhận đã đọc lại toàn bộ PDF LMS của bài 1–11.
+
 ## Ghi nhận theo bộ PDF ZIP trước đó
 
 ### Kiểm tra bổ sung bài 15, 18 và 25
@@ -53,7 +72,7 @@ Nguồn: [đề bài viết trên LMS](https://vietcodedi.id.vn/student/assignme
 - **Bài 18:** danh sách bảy mục theo PDF LMS hiện hành; mục đầu gồm cả Bánh tráng Mỹ Lồng và bánh phồng Sơn Đốc.
 - **Bài 21:** giữ hai quảng cáo xếp dọc cả khi trang chuyển về một cột trên điện thoại.
 - **Bài 22:** thẻ thông tin bo góc 10px; thêm chuyển màu mượt cho tiêu đề thẻ, dòng trạng thái và nền nút gạt.
-- **Bài 25 và 27:** chỉnh mô tả địa danh trên thẻ cho sát nội dung ảnh mẫu.
+- **Bài 25 và 27:** mô tả địa danh đã chuyển theo PDF LMS hiện hành.
 - **Bài 28:** chỉnh chú thích ảnh đầu theo mẫu; sửa lỗi tự chạy lại sau khi đã tạm dừng rồi bấm chuyển ảnh. Nút tiếp tục vẫn khôi phục trình chiếu tự động.
 
 ## Đối chiếu từng bài
@@ -74,11 +93,11 @@ Nguồn: [đề bài viết trên LMS](https://vietcodedi.id.vn/student/assignme
 | 23 | Sáu ảnh, lưới ba cột trên máy tính; bo góc, bóng, zoom 1.12 và lớp phủ tên khi hover/focus; transition 0.4 giây; tên ảnh hiện sẵn trên thiết bị cảm ứng. |
 | 24 | Đủ Starter/Pro/Team với nhãn/tên/giá/quyền lợi/nút; Pro nổi bật bằng viền, bóng và nâng vị trí; ba cột responsive. |
 | 25 | Đã thay bằng bản LMS Bootstrap 6 ở phần trên: Drawer, lg:navbar-expand, row g-7, md:col-4, module JS, ảnh 180px và footer mới. |
-| 26 | Card header success; row g-3 và các cột; form-control, form-select, radio, checkbox, required; đăng ký hợp lệ và nhập lại. |
-| 27 | Ba card col-sm-6 col-lg-4, h-100, mt-auto; từng nút Chi tiết mở đúng modal; đóng modal; accordion chỉ mở một mục. |
-| 28 | Ba slide cao 340px, caption, prev/next, indicators; tự chạy, tạm dừng và tiếp tục; ba tab đổi nội dung không tải lại trang. |
-| 29 | Các cột dữ liệu, striped/hover, badge; 42 bản ghi và phân trang có đổi dữ liệu; trang cuối và nút bị vô hiệu hóa đúng; bảng cuộn riêng trên điện thoại. |
-| 30 | Sidebar, bốn thẻ, bóng; tỉ lệ đã nộp 75%, chưa nộp 25%, điểm trung bình 78%; tiến độ bốn chương, badge và xuất CSV. |
+| 26 | Theo PDF LMS hiện hành: Form row g-5/data-bs-validate, md:col-6/form-field, form-control cho cả select, radio/check, bốn lớp và ba kỹ năng đúng đề; checkValidity, thông báo thành công và reset. |
+| 27 | Theo PDF LMS hiện hành: Ba Card sm:col-6 lg:col-4, ảnh 175px; dialog#md và show.bs.dialog lấy data-title/data-info; accordion details[name=ac], mục đầu open. |
+| 28 | Theo PDF LMS hiện hành: Carousel #trinh/overlay/scroll-snap, ảnh 360px, chú thích và điều khiển mới; ba Tab data-bs-toggle=tab với nội dung đúng PDF, container tối đa 900px. |
+| 29 | Theo PDF LMS hiện hành: Bảng kết quả học tập với năm sinh viên cụ thể, badge học kỳ; thead data-bs-theme=dark, badge theme-*; Trước/1/2/3/Sau, JS chuyển active theo phần khuyến khích của đề. |
+| 30 | Theo PDF LMS hiện hành: Sidebar 230px, bốn KPI 128/96/32/7.8 và progress 80/75/25/78%; bốn chương 100/85/70/50%; giao diện Bootstrap 6 không thêm CSV ngoài đề. |
 
 ## Cách đối chiếu ảnh minh họa
 
@@ -94,6 +113,6 @@ Nguồn: [đề bài viết trên LMS](https://vietcodedi.id.vn/student/assignme
 - Chrome ở 1280×900 và 390×844: tải trang, tài nguyên ảnh, lỗi JavaScript, tương tác và ảnh chụp kết quả.
 - Giả lập thiết bị cảm ứng ở rộng 320, 390 và 768 px: tràn ngang, thao tác chạm, menu, modal, biểu mẫu, máy tính và tên ảnh.
 - Kiểm tra cấu trúc từng bài, UTF-8, viewport, ID không trùng, đường dẫn tương đối đúng chữ hoa/thường, CSS/JS riêng và thư mục ảnh chỉ có ở bài dùng ảnh.
-- Kiểm tra cú pháp toàn bộ JavaScript, `git diff --check` và giữ nguyên ex01–ex11 cùng trang mục lục.
+- Kiểm tra cú pháp JavaScript và `git diff --check`; thay đổi bài 1–11 được giới hạn ở README và các sửa lỗi cụ thể bài 7, 8 đã ghi ở trên.
 
 Giả lập cảm ứng kiểm tra hành vi responsive trên Chrome; ảnh chụp và bố cục được đối chiếu trực quan với tài liệu.

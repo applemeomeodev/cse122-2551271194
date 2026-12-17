@@ -7,7 +7,7 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap_6-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 🔗 **[Xem demo trực tuyến](https://applemeomeodev.github.io/cse122-2551271194/)**
 
@@ -26,7 +26,7 @@ Mỗi bài rèn một nhóm kỹ năng, đi từ trang web tĩnh đơn giản đ
 | 1 | **HTML5 cơ bản** | 1 – 11 | Thẻ ngữ nghĩa, danh sách, bảng, biểu mẫu, `figure`/`figcaption` |
 | 2 | **JavaScript** | 12 – 17 | DOM, sự kiện, `Date`, `setInterval`, kiểm tra biểu mẫu bằng regex |
 | 3 | **CSS3 bố cục & hiệu ứng** | 18 – 24 | Flexbox, Grid, `filter`, biến CSS, `transition`, `hover` |
-| 4 | **Bootstrap** | 25 – 30 | Navbar, Card, Modal, Accordion, Carousel, Pagination, Dashboard |
+| 4 | **Bootstrap 6** | 25 – 30 | Navbar/Drawer, Card, Dialog, Accordion, Carousel, Pagination, Dashboard |
 
 ---
 
@@ -88,11 +88,11 @@ Mỗi bài rèn một nhóm kỹ năng, đi từ trang web tĩnh đơn giản đ
 | Bài | Nội dung | Mã nguồn | Xong |
 |:---:|---|:---:|:---:|
 | 25 | Trang du lịch với Navbar & Grid | [bai25](ex25) | ✅ |
-| 26 | Form đăng ký với Bootstrap | [bai26](ex26) | 🔎 |
-| 27 | Trang sản phẩm với Card, Modal & Accordion | [bai27](ex27) | 🔎 |
-| 28 | Carousel & Tabs | [bai28](ex28) | 🔎 |
-| 29 | Bảng dữ liệu & Phân trang | [bai29](ex29) | 🔎 |
-| 30 | Bảng điều khiển (Dashboard) | [bai30](ex30) | 🔎 |
+| 26 | Form đăng ký với Bootstrap | [bai26](ex26) | ✅ |
+| 27 | Trang sản phẩm với Card, Modal & Accordion | [bai27](ex27) | ✅ |
+| 28 | Carousel & Tabs | [bai28](ex28) | ✅ |
+| 29 | Bảng dữ liệu & Phân trang | [bai29](ex29) | ✅ |
+| 30 | Bảng điều khiển (Dashboard) | [bai30](ex30) | ✅ |
 
 ---
 
@@ -163,8 +163,8 @@ Cài extension **Live Server** trong VS Code, chuột phải `index.html` → **
 
 ## Trạng thái đối chiếu đề
 
-**Bài 15, 18 và 25 đã được đối chiếu trực tiếp với PDF LMS hiện hành.** Bài 15 theo thông số vỏ 320px và kết quả 34px; bài 18 dùng Grid `2fr 1fr`, gap 24px, tiêu đề 30px và drop cap 3rem; bài 25 dùng Bootstrap 6.0.0-alpha.2 qua CDN, module JS, Drawer và Grid theo đề cập nhật ngày 10/12/2026.
+**Bài 15, 18 và 25–30 đã được đối chiếu trực tiếp với PDF LMS hiện hành.** Bài 15 theo thông số vỏ 320px và kết quả 34px; bài 18 dùng Grid `2fr 1fr`, gap 24px, tiêu đề 30px và drop cap 3rem; bài 25 dùng Bootstrap 6.0.0-alpha.2 qua CDN, module JS, Drawer và Grid theo đề cập nhật ngày 10/12/2026.
 
-Các bài khác trong phạm vi 12–30 hiện được xây dựng theo tài liệu trong ZIP ban đầu. Kết quả kiểm tra chạy trang không xác nhận chúng đáp ứng bản đề LMS mới; cần đối chiếu từng PDF hiện hành trước khi kết luận hoàn tất.
+Bài 1–11 có README riêng với mô tả, danh sách tệp, cách mở và tác giả/liên hệ. Đã kiểm tra metadata, ảnh và responsive; sửa lỗi cột bài 7 và ảnh/liên kết bài 8 theo nhận xét cụ thể. Các bài 12–14, 16–17, 19–24 hiện được xây dựng theo tài liệu trong ZIP ban đầu. Kết quả kiểm tra chạy trang không xác nhận chúng đáp ứng bản đề LMS mới; cần đối chiếu từng PDF hiện hành trước khi kết luận hoàn tất.
 
 Xem [báo cáo đối chiếu](REVIEW.md) và [cấu trúc thư mục](SUBMISSION.md).

@@ -1,6 +1,6 @@
 # Bài thực hành 12–30
 
-19 bài được đặt riêng trong `ex12/` đến `ex30/`. Bài 15, 18 và 25 đã đối chiếu trực tiếp PDF LMS hiện hành; các bài còn lại đang chờ đối chiếu bản đề hiện hành. Bài 18 và 25 có index.html, css/style.css và images/; bài 18 không dùng JavaScript, bài 25 chỉ nạp bundle Bootstrap qua CDN. Bài 15 có thêm js/script.js và không dùng ảnh. Mỗi bài mở trực tiếp qua `exN/index.html`, hoặc chạy bằng Live Server trong VS Code. Mục lục ở `index.html` tại gốc repository liên kết đủ 30 bài.
+19 bài được đặt riêng trong `ex12/` đến `ex30/`. Bài 15, 18 và 25–30 đã đối chiếu trực tiếp PDF LMS hiện hành; các bài còn lại đang chờ đối chiếu bản đề hiện hành. Bài 18, 25 và 28 có index.html, css/style.css và images/; bài 18 không dùng JavaScript, bài 25 và 28 chỉ nạp bundle Bootstrap qua CDN. Bài 30 không có JavaScript riêng và không dùng ảnh. Bài 26, 27, 29 có JavaScript riêng để xử lý tương tác. Bài 15 có thêm js/script.js và không dùng ảnh. Mỗi bài mở trực tiếp qua `exN/index.html`, hoặc chạy bằng Live Server trong VS Code. Mục lục ở `index.html` tại gốc repository liên kết đủ 30 bài.
 
 ## Cấu trúc bắt buộc
 
@@ -16,10 +16,10 @@ exN/
 
 - Có `images/`: bài **12, 13, 14, 18, 19, 20, 21, 23, 25, 27, 28**. Ảnh nền, biểu tượng và ảnh chữ số cũng là tài nguyên ảnh.
 - Không có `images/`: bài **15, 16, 17, 22, 24, 26, 29, 30**.
-- Bài **18** chỉ có HTML, CSS và ảnh, không có JavaScript rỗng. Bài **25** dùng JS bundle Bootstrap qua CDN, không cần `js/script.js`. Cây thư mục trên có `js/` khi bài thực sự cần mã JavaScript riêng.
+- Bài **18** chỉ có HTML, CSS và ảnh, không có JavaScript rỗng. Bài **25, 28, 30** chỉ dùng JS bundle Bootstrap qua CDN, không cần `js/script.js`. Cây thư mục trên có `js/` khi bài thực sự cần mã JavaScript riêng.
 - HTML khai báo `lang="vi"`, UTF-8 và viewport. CSS và JavaScript được tách riêng; không dùng bảng để dàn trang. Bảng ở bài 29 dùng để trình bày dữ liệu sinh viên.
 - Đường dẫn HTML là tương đối: `css/style.css`, `js/script.js`, `images/ten-anh`. Ảnh nền trong CSS được tham chiếu bằng `../images/ten-anh` vì tính từ vị trí file CSS.
-- Bài **25** dùng **Bootstrap 6.0.0-alpha.2 qua CDN**, JS bundle dạng module, theo đề LMS cập nhật ngày 10/12/2026. Bài **26–30** hiện vẫn dùng Bootstrap 5.3.3 theo ZIP cũ và cần đối chiếu PDF LMS mới. Cần Internet để tải thư viện. Bài 12–24 không dùng Bootstrap.
+- Bài **25–30** dùng **Bootstrap 6.0.0-alpha.2 qua CDN**, JS bundle dạng module, theo đề LMS cập nhật ngày 10/12/2026. Cần Internet để tải thư viện. Bài 12–24 không dùng Bootstrap.
 - Dữ liệu tài khoản, đăng ký CLB, đặt tour, danh sách sinh viên và thống kê là dữ liệu minh họa trong trình duyệt. Không có máy chủ tiếp nhận đăng ký hoặc dịch vụ đặt chỗ.
 
 ## Đối chiếu yêu cầu từng bài
@@ -40,11 +40,11 @@ exN/
 | 23 | Lưới sáu ảnh, bo góc và bóng; hover/focus phóng ảnh 1.12 lần và hiện tên với gradient đen mờ; transition 0.4 giây. Trên điện thoại hiển thị tên ảnh sẵn. |
 | 24 | Ba gói Starter/Pro/Team, nhãn, tên, giá, quyền lợi và nút đăng ký; gói Pro nổi bật bằng viền, vị trí và bóng. |
 | 25 | Theo đề LMS Bootstrap 6: navbar lg:navbar-expand, data-bs-theme="dark", Drawer bên phải và ba mục menu; Hero căn trái; row g-7, md:col-4, card h-100 shadow-sm; ảnh 180px; footer nền đen, chữ © 2026 CSE.TLU - Bootstrap 6. |
-| 26 | Form CLB trong card, header `bg-success`; `row g-3`, `col-md-6`/`col-12`, `form-control`, `form-select`, radio, checkbox; `required` kiểm tra hợp lệ; Nhập lại và Đăng ký. |
-| 27 | Ba card Sơn Đoòng/ĐBSCL/Phong Nha, `col-sm-6 col-lg-4`, `h-100`, `mt-auto`; Chi tiết mở modal tương ứng; Đóng/Đặt ngay; accordion mở một mục nhờ `data-bs-parent`. |
-| 28 | Carousel ba ảnh cao 340px, caption, prev/next, indicators, tự chạy; ba tab Giới thiệu/Lịch trình/Chi phí đổi nội dung không tải lại trang. Có nút tạm dừng/tiếp tục trình chiếu. |
-| 29 | Bảng Mã SV/Họ tên/Lớp/Điểm/Trạng thái, striped + hover, badge màu; `table-responsive` cuộn ngang trên điện thoại. Phân trang thực tế 42 bản ghi, 5 bản ghi/trang, đánh dấu trang hiện tại. Ngưỡng Đạt là 6 theo trạng thái trong hình mẫu. |
-| 30 | Sidebar, bốn thẻ thống kê, bóng đổ, thanh tiến độ đúng tỉ lệ và danh sách tiến độ bốn chương. Đã nộp 96/128 = 75%, chưa nộp 32/128 = 25%, điểm 7.8/10 = 78%. Xuất báo cáo CSV. |
+| 26 | Form row g-5/data-bs-validate, md:col-6/form-field, form-control cho cả select, radio/check, bốn lớp và ba kỹ năng đúng đề; checkValidity, thông báo thành công và reset. |
+| 27 | Ba Card sm:col-6 lg:col-4, ảnh 175px; dialog#md và show.bs.dialog lấy data-title/data-info; accordion details[name=ac], mục đầu open. |
+| 28 | Carousel #trinh/overlay/scroll-snap, ảnh 360px, chú thích và điều khiển mới; ba Tab data-bs-toggle=tab với nội dung đúng PDF, container tối đa 900px. |
+| 29 | Bảng kết quả học tập với năm sinh viên cụ thể, badge học kỳ; thead data-bs-theme=dark, badge theme-*; Trước/1/2/3/Sau, JS chuyển active theo phần khuyến khích của đề. |
+| 30 | Sidebar 230px, bốn KPI 128/96/32/7.8 và progress 80/75/25/78%; bốn chương 100/85/70/50%; giao diện Bootstrap 6 không thêm CSV ngoài đề. |
 
 ## Video OBS bắt buộc — mỗi bài 3–7 phút
 
