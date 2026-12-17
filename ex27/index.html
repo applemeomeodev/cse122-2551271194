@@ -3,126 +3,67 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Bài 27 — Trang sản phẩm với Card, Modal &amp; Accordion">
-    <title>
-      Bài 27 — Trang sản phẩm với Card, Modal &amp; Accordion
-    </title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Bài 27 — Danh lam thắng cảnh</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
     <link rel="stylesheet" href="css/style.css">
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer>
-    </script>
-    <script src="js/script.js" defer>
-    </script>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
   </head>
-  <body>
-    <main class="container py-4">
-      <h1 class="text-danger text-center mb-4">
-        Danh lam thắng cảnh
-      </h1>
-      <section class="row g-4 mb-4" aria-label="Địa danh">
-        <div class="col-sm-6 col-lg-4">
+  <body class="bg-1">
+    <main class="container py-7">
+      <h2 class="text-center fg-danger mb-7">Danh lam thắng cảnh</h2>
+      <section class="row g-7" aria-label="Danh sách địa danh">
+        <div class="sm:col-6 lg:col-4">
           <article class="card h-100 shadow-sm">
-            <img class="card-img-top" src="images/2-son-doong.jpg" alt="Hang Sơn Đoòng">
-            <div class="card-body d-flex flex-column">
-              <h2 class="card-title h5">
-                Hang Sơn Đoòng
-              </h2>
-              <p>
-                Hang động tự nhiên lớn nhất thế giới.
-              </p>
-              <button class="btn btn-danger mt-auto" type="button" data-bs-toggle="modal" data-bs-target="#detail-modal" data-place="1">
-                Chi tiết
-              </button>
+            <img class="card-img-top" src="images/2-son-doong.jpg" alt="Hang Sơn Đoòng" width="768" height="1024" decoding="async">
+            <div class="card-body">
+              <h5 class="card-title">Hang Sơn Đoòng</h5>
+              <p class="card-text fg-3">Hang động tự nhiên lớn nhất thế giới tại Quảng Bình.</p>
+              <button class="btn-solid theme-danger mt-auto w-100" type="button" data-bs-toggle="dialog" data-bs-target="#md" data-title="Hang Sơn Đoòng" data-info="Lịch trình minh họa: 4 ngày 3 đêm khám phá hang Sơn Đoòng. Giá tour minh họa: 75.000.000đ/người.">Chi tiết</button>
             </div>
           </article>
         </div>
-        <div class="col-sm-6 col-lg-4">
+        <div class="sm:col-6 lg:col-4">
           <article class="card h-100 shadow-sm">
-            <img class="card-img-top" src="images/5-mekong.jpg" alt="Đồng bằng sông Cửu Long">
-            <div class="card-body d-flex flex-column">
-              <h2 class="card-title h5">
-                ĐBSCL
-              </h2>
-              <p>
-                Miệt vườn sông nước trù phú.
-              </p>
-              <button class="btn btn-danger mt-auto" type="button" data-bs-toggle="modal" data-bs-target="#detail-modal" data-place="4">
-                Chi tiết
-              </button>
+            <img class="card-img-top" src="images/5-mekong.jpg" alt="Đồng bằng sông Cửu Long" width="1280" height="853" decoding="async">
+            <div class="card-body">
+              <h5 class="card-title">Đồng bằng sông Cửu Long</h5>
+              <p class="card-text fg-3">Chợ nổi, miệt vườn trái cây và văn hóa sông nước miền Tây.</p>
+              <button class="btn-solid theme-danger mt-auto w-100" type="button" data-bs-toggle="dialog" data-bs-target="#md" data-title="Đồng bằng sông Cửu Long" data-info="Lịch trình minh họa: 1 ngày tham quan chợ nổi và miệt vườn. Giá vé minh họa: 650.000đ/người.">Chi tiết</button>
             </div>
           </article>
         </div>
-        <div class="col-sm-6 col-lg-4">
+        <div class="sm:col-6 lg:col-4">
           <article class="card h-100 shadow-sm">
-            <img class="card-img-top" src="images/6-phong-nha.jpg" alt="Động Phong Nha">
-            <div class="card-body d-flex flex-column">
-              <h2 class="card-title h5">
-                Động Phong Nha
-              </h2>
-              <p>
-                Hệ thống hang động kỳ vĩ.
-              </p>
-              <button class="btn btn-danger mt-auto" type="button" data-bs-toggle="modal" data-bs-target="#detail-modal" data-place="5">
-                Chi tiết
-              </button>
+            <img class="card-img-top" src="images/6-phong-nha.jpg" alt="Động Phong Nha" width="1280" height="763" decoding="async">
+            <div class="card-body">
+              <h5 class="card-title">Động Phong Nha</h5>
+              <p class="card-text fg-3">Hệ thống thạch nhũ kỳ ảo bên dòng sông Son xanh biếc.</p>
+              <button class="btn-solid theme-danger mt-auto w-100" type="button" data-bs-toggle="dialog" data-bs-target="#md" data-title="Động Phong Nha" data-info="Lịch trình minh họa: nửa ngày đi thuyền tham quan động Phong Nha. Giá vé minh họa: 150.000đ/người, chưa gồm thuyền.">Chi tiết</button>
             </div>
           </article>
         </div>
       </section>
-      <section class="accordion" id="travel-accordion" aria-label="Thông tin du lịch">
-        <article class="accordion-item">
-          <h2 class="accordion-header">
-            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#experience" aria-expanded="true" aria-controls="experience">
-              Kinh nghiệm du lịch
-            </button>
-          </h2>
-          <div id="experience" class="accordion-collapse collapse show" data-bs-parent="#travel-accordion">
-            <div class="accordion-body">
-              Chuẩn bị giấy tờ, đặt tour sớm, mang theo thuốc chống côn trùng.
-            </div>
-          </div>
-        </article>
-        <article class="accordion-item">
-          <h2 class="accordion-header">
-            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#cost" aria-expanded="false" aria-controls="cost">
-              Chi phí dự kiến
-            </button>
-          </h2>
-          <div id="cost" class="accordion-collapse collapse" data-bs-parent="#travel-accordion">
-            <div class="accordion-body">
-              Chi phí tùy điểm đến, thời gian và dịch vụ. Cần dự trù phương tiện, lưu trú, ăn uống, vé tham quan và một khoản dự phòng.
-            </div>
-          </div>
-        </article>
-      </section>
-      <p id="booking-status" class="alert alert-success mt-4" role="status" hidden>
-      </p>
-    </main>
-    <div class="modal fade" id="detail-modal" tabindex="-1" aria-labelledby="detail-title" aria-hidden="true">
-      <div class="modal-dialog modal-dialog-centered">
-        <section class="modal-content">
-          <header class="modal-header">
-            <h2 class="modal-title fs-5" id="detail-title">
-              Thông tin địa danh
-            </h2>
-            <button class="btn-close" type="button" data-bs-dismiss="modal" aria-label="Đóng">
-            </button>
-          </header>
-          <div class="modal-body">
-            <img id="detail-image" class="img-fluid rounded mb-3" alt="">
-            <p id="detail-description">
-            </p>
-          </div>
-          <footer class="modal-footer">
-            <button class="btn btn-secondary" type="button" data-bs-dismiss="modal">
-              Đóng
-            </button>
-            <button id="book-button" class="btn btn-danger" type="button" data-bs-dismiss="modal">
-              Đặt ngay
-            </button>
-          </footer>
-        </section>
+      <div class="accordion theme-primary mt-7 shadow-sm" id="ac">
+        <details class="accordion-item" name="ac" open>
+          <summary class="accordion-header">Kinh nghiệm du lịch<svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg></summary>
+          <div class="accordion-body">Nên đặt vé trước 2 tuần và chuẩn bị trang phục phù hợp theo mùa.</div>
+        </details>
+        <details class="accordion-item" name="ac">
+          <summary class="accordion-header">Chi phí dự kiến<svg class="accordion-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2 5 6 6 6-6"/></svg></summary>
+          <div class="accordion-body">Chi phí trung bình từ 2.500.000đ đến 5.500.000đ/người.</div>
+        </details>
       </div>
-    </div>
+    </main>
+    <dialog class="dialog" id="md" aria-labelledby="mdTitle">
+      <div class="dialog-header">
+        <h5 class="dialog-title" id="mdTitle">Thông tin địa danh</h5>
+        <button class="btn-close" type="button" data-bs-dismiss="dialog" aria-label="Đóng hộp thoại"></button>
+      </div>
+      <div class="dialog-body" id="mdBody"></div>
+      <div class="dialog-footer">
+        <button class="btn-solid theme-secondary" type="button" data-bs-dismiss="dialog">Đóng</button>
+      </div>
+    </dialog>
+    <script type="module" src="js/script.js"></script>
   </body>
 </html>
