@@ -1,103 +1,12 @@
-/* Bài 28: Carousel & Tabs. Bố cục responsive, không dùng bảng để dàn trang. */
-* {
-  box-sizing:border-box
-}
-body {
-  margin:0;
-  font-family:Arial,Helvetica,sans-serif;
-  color:#1e293b;
-  line-height:1.6
-}
-button,input,select,textarea {
-  font:inherit
-}
-button {
-  cursor:pointer
-}
-button:disabled {
-  cursor:default
-}
-img {
-  max-width:100%;
-  display:block
-}
-h1,h2,h3,p {
-  margin-top:0
-}
-a {
-  color:inherit
-}
-button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible {
-  outline:3px solid #60a5fa;
-  outline-offset:3px
-}
-.sr-only {
-  position:absolute;
-  width:1px;
-  height:1px;
-  padding:0;
-  overflow:hidden;
-  clip:rect(0,0,0,0);
-  white-space:nowrap;
-  border:0
-}
-[hidden] {
-  display:none!important
-}
-@media(prefers-reduced-motion:reduce) {
-  *,*::before,*::after {
-    animation-duration:.01ms!important;
-    transition-duration:.01ms!important;
-    scroll-behavior:auto!important
-  }
-}
-body {
-  background:#f8f9fa;
-  color:#212529
-}
-h1 {
-  font-size:38px;
-  font-weight:600
+/* Bài 28 — Carousel scroll-snap và Tab của Bootstrap 6. */
+.container {
+  max-width: 900px;
 }
 .carousel-item img {
-  height:340px;
-  object-fit:cover
+  height: 360px;
+  object-fit: cover;
 }
-.carousel-caption {
-  left:0;
-  right:0;
-  bottom:0;
-  padding:52px 50px 36px;
-  background:linear-gradient(transparent,#000b);
-  color:#fff
-}
-.carousel-caption p {
-  margin-bottom:0
-}
-.nav-pills .nav-link {
-  font-size:20px
-}
-.tab-content {
-  min-height:100px
-}
-@media(max-width:575px) {
-  h1 {
-    font-size:30px
-  }
-  .carousel-item img {
-    height:340px
-  }
-  .carousel-caption {
-    padding:55px 30px 30px
-  }
-  .carousel-caption p {
-    font-size:14px
-  }
-  .nav-pills .nav-link {
-    font-size:16px;
-    padding:10px 13px
-  }
-  .tab-content {
-    padding:20px!important
-  }
+.slide-caption {
+  width: max-content;
+  max-width: calc(100% - 2rem);
 }
