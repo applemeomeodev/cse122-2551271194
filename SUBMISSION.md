@@ -16,6 +16,7 @@ exN/
 
 - Có `images/`: bài **12, 13, 14, 18, 19, 20, 21, 23, 25, 27, 28**. Ảnh nền, biểu tượng và ảnh chữ số cũng là tài nguyên ảnh.
 - Không có `images/`: bài **15, 16, 17, 22, 24, 26, 29, 30**.
+- Bài **18** chỉ có HTML, CSS và ảnh, không có JavaScript rỗng. Bài **25** dùng JS bundle Bootstrap qua CDN, không cần `js/script.js`. Cây thư mục trên có `js/` khi bài thực sự cần mã JavaScript riêng.
 - HTML khai báo `lang="vi"`, UTF-8 và viewport. CSS và JavaScript được tách riêng; không dùng bảng để dàn trang. Bảng ở bài 29 dùng để trình bày dữ liệu sinh viên.
 - Đường dẫn HTML là tương đối: `css/style.css`, `js/script.js`, `images/ten-anh`. Ảnh nền trong CSS được tham chiếu bằng `../images/ten-anh` vì tính từ vị trí file CSS.
 - Bài **25** dùng **Bootstrap 6.0.0-alpha.2 qua CDN**, JS bundle dạng module, theo đề LMS cập nhật ngày 10/12/2026. Bài **26–30** hiện vẫn dùng Bootstrap 5.3.3 theo ZIP cũ và cần đối chiếu PDF LMS mới. Cần Internet để tải thư viện. Bài 12–24 không dùng Bootstrap.
