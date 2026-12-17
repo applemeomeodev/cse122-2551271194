@@ -2,10 +2,16 @@
 
 Đối chiếu từng đề trong bộ tài liệu và ảnh `DE_BAI_ANH/BaiNN.png`. Bài 12–24 dùng HTML/CSS/JavaScript thuần. Bài 25–30 nạp Bootstrap 5.3.3 qua CDN.
 
-## Các điểm đã sửa trong lần rà soát này
+## Các điểm đã hiệu chỉnh sau khi đối chiếu
 
 - **Bài 12:** tăng vùng hiển thị lịch, căn lại phần nhập ngày và cỡ chữ; bỏ nút tăng/giảm chiếm chỗ trong ô số để năm bốn chữ số dễ đọc trên điện thoại.
+- **Bài 13:** chữ số cao 52px theo bảng gợi ý.
+- **Bài 14:** bổ sung đủ bốn cạnh viền xanh cho ảnh, bo góc 6px; dùng `nth-child(even)` để so le các khối theo gợi ý.
 - **Bài 15:** sửa lỗi tính tiếp với kết quả dạng khoa học. Ví dụ `1 ÷ 1000000000 =`, sau đó `+ 1 =`, hiện đúng `1.000000001`.
+- **Bài 16:** khung ứng dụng rộng tối đa 600px theo bảng gợi ý.
+- **Bài 18:** danh sách đúng bảy món trong lời đề; bỏ món bánh phồng Sơn Đốc được thêm trong ảnh minh họa.
+- **Bài 21:** giữ hai quảng cáo xếp dọc cả khi trang chuyển về một cột trên điện thoại.
+- **Bài 22:** thẻ thông tin bo góc 10px; thêm chuyển màu mượt cho tiêu đề thẻ, dòng trạng thái và nền nút gạt.
 - **Bài 25 và 27:** chỉnh mô tả địa danh trên thẻ cho sát nội dung ảnh mẫu.
 - **Bài 28:** chỉnh chú thích ảnh đầu theo mẫu; sửa lỗi tự chạy lại sau khi đã tạm dừng rồi bấm chuyển ảnh. Nút tiếp tục vẫn khôi phục trình chiếu tự động.
 
@@ -14,16 +20,16 @@
 | Bài | Nội dung đã kiểm tra |
 | --- | --- |
 | 12 | Ngày/tháng/năm; nút In lịch; Date tính thứ, ngày hợp lệ và năm nhuận; năm/ngày đỏ, tháng/thứ xanh, lời chào đỏ in nghiêng; nền ảnh. |
-| 13 | Sáu ảnh chữ số và hai ảnh dấu hai chấm; hh:mm:ss cập nhật mỗi giây; nền đen và lời chào đỏ theo giờ. |
-| 14 | Đủ sáu kỳ quan, tên/mô tả/ảnh; dải xanh chữ vàng, dẫn nhập in nghiêng, số thứ tự, viền xanh; lưới responsive và ảnh/chữ so le giữa hai hàng. |
+| 13 | Sáu ảnh chữ số cao 52px và hai ảnh dấu hai chấm; hh:mm:ss cập nhật mỗi giây; nền đen và lời chào đỏ theo giờ. |
+| 14 | Đủ sáu kỳ quan, tên/mô tả/ảnh; dải xanh chữ vàng, dẫn nhập in nghiêng, số thứ tự; ảnh có đủ bốn cạnh viền xanh và bo góc 6px; lưới responsive, ảnh/chữ so le bằng nth-child(even). |
 | 15 | Bàn phím bốn cột, năm hàng; số 0–9, dấu thập phân, cộng/trừ/nhân/chia, %, ngoặc, C và =; ưu tiên phép tính; chia 0 và biểu thức sai; tính tiếp từ kết quả. |
-| 16 | Thêm, xóa, đổi trạng thái bằng nhãn/checkbox; gạch ngang việc xong; số việc còn lại cập nhật ngay; dữ liệu nhập hiển thị dạng chữ, không được thực thi như HTML. |
+| 16 | Khung rộng tối đa 600px; thêm, xóa, đổi trạng thái bằng nhãn/checkbox; gạch ngang việc xong; số việc còn lại cập nhật ngay; dữ liệu nhập hiển thị dạng chữ, không được thực thi như HTML. |
 | 17 | Họ tên không trống, email đúng dạng, mật khẩu ít nhất sáu ký tự, xác nhận khớp; viền và thông báo đỏ/xanh; chặn dữ liệu sai; đổi mật khẩu kiểm tra lại xác nhận. |
 | 18 | Bài Bông điên điển, ảnh bên phải trên máy tính, tiêu đề và drop cap cam; khối Hương vị miền Nam viền xanh, tiêu đề xanh in nghiêng, bảy mục chia hai cột. |
 | 19 | Ảnh Mũi Né bên trái khoảng một phần ba; tiêu đề vàng có bóng, khung viền cam nét đứt, Phan Thiết/Hòn Rơm đỏ in đậm. |
 | 20 | Đủ 13 nút; thay đổi ảnh ngay; nút đang chọn nổi bật; filter/transform/mask/opacity thực sự được áp dụng; Wave có bộ lọc SVG. |
-| 21 | Banner, menu trái, nội dung giữa và hai quảng cáo bên phải; hộp menu con vàng; Grid/Flex và chuyển một cột trên màn hình hẹp. |
-| 22 | Biến màu trong :root, ghi đè bằng .toi; chuyển Sáng/Tối và transition; mọi mã màu chỉ khai báo trong hai bộ biến này. |
+| 21 | Banner, menu trái, nội dung giữa và hai quảng cáo bên phải; hộp menu con vàng; Grid/Flex và chuyển một cột trên màn hình hẹp; hai quảng cáo tiếp tục xếp dọc trên điện thoại. |
+| 22 | Biến màu trong :root, ghi đè bằng .toi; thẻ bo góc 10px; chuyển Sáng/Tối và transition cho nền/chữ; mọi mã màu chỉ khai báo trong hai bộ biến này. |
 | 23 | Sáu ảnh, lưới ba cột trên máy tính; bo góc, bóng, zoom 1.12 và lớp phủ tên khi hover/focus; transition 0.4 giây; tên ảnh hiện sẵn trên thiết bị cảm ứng. |
 | 24 | Đủ Starter/Pro/Team với nhãn/tên/giá/quyền lợi/nút; Pro nổi bật bằng viền, bóng và nâng vị trí; ba cột responsive. |
 | 25 | Navbar primary và menu hamburger; hero; ba card col-md-4, g-4, shadow-sm; footer; ảnh và thao tác mở thông tin tour. |
@@ -36,8 +42,9 @@
 ## Cách đối chiếu ảnh minh họa
 
 - Ảnh bài 13 và 18–21 có tài nguyên không hiển thị. Mã nguồn dùng các file gốc đi kèm để hiển thị đầy đủ.
-- Bài 14 có khác biệt giữa lời đề và ảnh: lời đề yêu cầu ảnh/chữ so le, còn ảnh mẫu đặt ảnh trên ở cả hai hàng. Mã nguồn giữ yêu cầu so le trên máy tính.
-- Bài 17 hiển thị trạng thái theo dữ liệu thật: xác nhận chỉ xanh khi khớp mật khẩu; không đặt sẵn trạng thái hợp lệ như một hình tĩnh.
+- Bài 14 có khác biệt giữa lời đề và ảnh: lời đề yêu cầu ảnh/chữ so le, còn ảnh mẫu đặt ảnh trên ở cả hai hàng. Mã nguồn giữ yêu cầu so le giữa các khối chẵn/lẻ trên máy tính.
+- Bài 17 hiển thị trạng thái theo từng ô: ô sai có viền đỏ và lỗi ngay dưới ô, ô đúng có viền xanh. Chỉ khi cả bốn ô sai thì cả bốn đều đỏ. Xác nhận chỉ xanh khi khớp mật khẩu.
+- Bài 18 theo danh sách bảy món trong lời đề. Ảnh mẫu thêm bánh phồng Sơn Đốc vào mục đầu; mã nguồn dùng đúng Bánh tráng Mỹ Lồng cho mục này.
 - Bài 23 hiện lớp phủ khi hover/focus đúng lời đề; trên thiết bị cảm ứng hiện tên sẵn để dễ sử dụng.
 - Ngày/giờ, lời chào, kết quả tính, dữ liệu biểu mẫu và trạng thái tương tác thay đổi theo thao tác. Kích thước trang thích nghi theo màn hình.
 

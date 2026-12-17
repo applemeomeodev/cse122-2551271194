@@ -27,7 +27,7 @@ exN/
 | --- | --- |
 | 12 | Nhập ngày/tháng/năm, bấm In lịch; hiện năm, tháng, ngày, thứ và lời chào theo giờ. Kiểm tra ngày không tồn tại và năm nhuận. Dùng `Date`, `getDay`, `getMonth`, `getHours`, `addEventListener`; nền `Nen.gif`. |
 | 13 | Đồng hồ `hh:mm:ss` tự cập nhật mỗi giây bằng `setInterval`; sáu ảnh chữ số `00.gif`–`09.gif`, hai ảnh `haicham.gif`; nền đen, lời chào đỏ theo buổi. |
-| 14 | Sáu kỳ quan: Vịnh Hạ Long, Sơn Đoòng, Bản Giốc, Fansipan, ĐBSCL, Phong Nha. Dải xanh lá chữ vàng, dẫn nhập xanh in nghiêng, số thứ tự, ảnh viền xanh; ảnh/chữ so le giữa hai hàng trên máy tính. |
+| 14 | Sáu kỳ quan: Vịnh Hạ Long, Sơn Đoòng, Bản Giốc, Fansipan, ĐBSCL, Phong Nha. Dải xanh lá chữ vàng, dẫn nhập xanh in nghiêng, số thứ tự, ảnh có đủ bốn cạnh viền xanh; ảnh/chữ so le giữa các khối chẵn/lẻ trên máy tính. |
 | 15 | Máy tính lưới 4 cột × 5 hàng; nhập số và phép tính, `=`, `C`, `%`, dấu ngoặc; hiện biểu thức và kết quả. Ưu tiên nhân/chia trước cộng/trừ, báo lỗi chia 0; không dùng `eval`. `%` được hiểu là chia số đứng trước cho 100. |
 | 16 | Thêm/xóa việc, bấm nhãn hoặc checkbox để đổi trạng thái, gạch ngang việc xong; cập nhật số việc còn lại, không tải lại trang. |
 | 17 | Bấm Đăng ký để kiểm tra họ tên không rỗng, email đúng định dạng, mật khẩu ít nhất 6 ký tự, xác nhận phải khớp. Sai: viền đỏ và lỗi ngay dưới ô; đúng: viền xanh và dấu ✓. Chặn gửi khi sai. |
