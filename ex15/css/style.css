@@ -4,7 +4,7 @@
   --calculator-background:#111827;
   --screen-background:#022c22;
   --result-color:#4ade80;
-  --expression-color:#36ad69;
+  --expression-color:#4ade80;
   --key-background:#25313f;
   --key-color:#e5e7eb;
   --operator-background:#0d6efd;
@@ -13,7 +13,7 @@
   --button-color:#fff;
   --hint-color:#9ca3af;
   --focus-color:#60a5fa;
-  --calculator-shadow:#11182733
+  --calculator-shadow:rgba(0,0,0,0.5)
 }
 * {
   box-sizing:border-box
@@ -50,7 +50,7 @@ button:focus-visible {
   border:0
 }
 .calculator {
-  width:min(100%,440px);
+  width:min(100%,320px);
   padding:24px;
   background:var(--calculator-background);
   border-radius:16px;
@@ -72,7 +72,7 @@ button:focus-visible {
   margin:0 0 10px
 }
 #result {
-  font:bold 48px monospace;
+  font:bold 34px monospace;
   display:block;
   line-height:1.2
 }
