@@ -14,6 +14,13 @@ Các ghi nhận bài 12–24 và 26–30 bên dưới dựa trên PDF ZIP ban đ
 
 ## Ghi nhận theo bộ PDF ZIP trước đó
 
+### Kiểm tra bổ sung bài 15, 18 và 25
+
+- Bài 15: chuyển script về cuối body, bỏ CSS không dùng và khai báo biến màu; giữ các thông số giao diện và thuật toán hiện tại. Đã kiểm tra lại tính toán, chia 0, xóa và tính tiếp từ kết quả dạng khoa học.
+- Bài 18: bỏ JavaScript rỗng và các selector không dùng, gộp khai báo body, dùng biến màu và khai báo kích thước ảnh gốc. Không áp các thông số cột/tiêu đề của bài 19 sang bài 18.
+- Bài 25: bổ sung kích thước gốc của ba ảnh và giải mã bất đồng bộ. Bootstrap 6, module, lớp theme và khoảng cách đã được kiểm tra; dialog/accordion không thuộc yêu cầu bài 25.
+- Có hướng dẫn, cấu trúc tệp và liên hệ tác giả trong README riêng của ba bài. Kiểm tra responsive và tài nguyên đều qua. Đây là kết quả kiểm tra mã nguồn; không xác nhận trạng thái của hệ thống chấm hoặc khả năng phân tích JSON của LMS. Bài 15 và 18 vẫn cần đối chiếu PDF LMS hiện hành để xác nhận các thông số riêng của đề mới.
+
 
 ## Các điểm đã hiệu chỉnh sau khi đối chiếu
 
