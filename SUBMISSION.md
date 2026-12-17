@@ -1,6 +1,6 @@
 # Bài thực hành 12–30
 
-19 bài được đặt riêng trong `ex12/` đến `ex30/`. Bài 25 đã đối chiếu đề LMS cập nhật; các bài còn lại trong phạm vi này đang chờ đối chiếu PDF LMS hiện hành. Bài 25 theo cấu trúc riêng trong đề LMS: index.html, css/style.css và images/; JavaScript chỉ nạp bundle qua CDN nên không có js/script.js riêng. Mỗi bài mở trực tiếp qua `exN/index.html`, hoặc chạy bằng Live Server trong VS Code. Mục lục ở `index.html` tại gốc repository liên kết đủ 30 bài.
+19 bài được đặt riêng trong `ex12/` đến `ex30/`. Bài 15, 18 và 25 đã đối chiếu trực tiếp PDF LMS hiện hành; các bài còn lại đang chờ đối chiếu bản đề hiện hành. Bài 18 và 25 có index.html, css/style.css và images/; bài 18 không dùng JavaScript, bài 25 chỉ nạp bundle Bootstrap qua CDN. Bài 15 có thêm js/script.js và không dùng ảnh. Mỗi bài mở trực tiếp qua `exN/index.html`, hoặc chạy bằng Live Server trong VS Code. Mục lục ở `index.html` tại gốc repository liên kết đủ 30 bài.
 
 ## Cấu trúc bắt buộc
 
@@ -29,10 +29,10 @@ exN/
 | 12 | Nhập ngày/tháng/năm, bấm In lịch; hiện năm, tháng, ngày, thứ và lời chào theo giờ. Kiểm tra ngày không tồn tại và năm nhuận. Dùng `Date`, `getDay`, `getMonth`, `getHours`, `addEventListener`; nền `Nen.gif`. |
 | 13 | Đồng hồ `hh:mm:ss` tự cập nhật mỗi giây bằng `setInterval`; sáu ảnh chữ số `00.gif`–`09.gif`, hai ảnh `haicham.gif`; nền đen, lời chào đỏ theo buổi. |
 | 14 | Sáu kỳ quan: Vịnh Hạ Long, Sơn Đoòng, Bản Giốc, Fansipan, ĐBSCL, Phong Nha. Dải xanh lá chữ vàng, dẫn nhập xanh in nghiêng, số thứ tự, ảnh có đủ bốn cạnh viền xanh; ảnh/chữ so le giữa các khối chẵn/lẻ trên máy tính. |
-| 15 | Máy tính lưới 4 cột × 5 hàng; nhập số và phép tính, `=`, `C`, `%`, dấu ngoặc; hiện biểu thức và kết quả. Ưu tiên nhân/chia trước cộng/trừ, báo lỗi chia 0; không dùng `eval`. `%` được hiểu là chia số đứng trước cho 100. |
+| 15 | Theo PDF LMS: vỏ 320px, bo 16px, bóng 0 20px 50px rgba(0,0,0,0.5); màn hình #022c22, chữ #4ade80, kết quả 34px. Lưới 4 cột × 5 hàng, số 0 chiếm 2 cột; `=`, `C`, `%`, dấu ngoặc và tính toán an toàn; script trước cuối body. |
 | 16 | Thêm/xóa việc, bấm nhãn hoặc checkbox để đổi trạng thái, gạch ngang việc xong; cập nhật số việc còn lại, không tải lại trang. |
 | 17 | Bấm Đăng ký để kiểm tra họ tên không rỗng, email đúng định dạng, mật khẩu ít nhất 6 ký tự, xác nhận phải khớp. Sai: viền đỏ và lỗi ngay dưới ô; đúng: viền xanh và dấu ✓. Chặn gửi khi sai. |
-| 18 | Bài Bông điên điển, tiêu đề và chữ cái đầu màu cam, ảnh bên phải; khối Hương vị miền Nam viền xanh và danh sách bảy món chia hai cột. |
+| 18 | Theo PDF LMS: h1 30px với span 0.6em/400, Grid 2fr 1fr/gap 24px, drop cap 3rem chỉ đoạn đầu, ảnh bo 8px. Aside viền xanh 2px, nền #f4fbf4, bảy mục hai cột; mục đầu có cả Bánh tráng Mỹ Lồng và bánh phồng Sơn Đốc. Không dùng JS. |
 | 19 | Ảnh Mũi Né bên trái khoảng 1/3; tiêu đề vàng có bóng; nội dung viền cam nét đứt; Phan Thiết, Hòn Rơm in đậm màu đỏ. |
 | 20 | Đủ 13 nút Gray, Xray, Invert, FlipH, FlipV, Glow, Shadow, Bold Shadow, DropShadow, Blur, Wave, Mask, Alpha. Bấm đổi hiệu ứng ngay; nút chọn nổi bật; Wave dùng bộ lọc SVG, các hiệu ứng còn lại dùng CSS hiện đại. |
 | 21 | Bốn vùng banner/menu/nội dung/quảng cáo; ảnh logo, nền banner và hai quảng cáo; menu con nền vàng. Grid/Flex, màn hình hẹp chuyển một cột. |

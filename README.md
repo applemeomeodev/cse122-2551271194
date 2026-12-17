@@ -67,7 +67,7 @@ Mỗi bài rèn một nhóm kỹ năng, đi từ trang web tĩnh đơn giản đ
 | 12 | In lịch | [bai12](ex12) | 🔎 |
 | 13 | Đồng hồ số | [bai13](ex13) | 🔎 |
 | 14 | Trang 6 kỳ quan thiên nhiên Việt Nam | [bai14](ex14) | 🔎 |
-| 15 | Máy tính đơn giản | [bai15](ex15) | 🔎 |
+| 15 | Máy tính đơn giản | [bai15](ex15) | ✅ |
 | 16 | Danh sách việc cần làm (To-do) | [bai16](ex16) | 🔎 |
 | 17 | Kiểm tra biểu mẫu bằng JavaScript | [bai17](ex17) | 🔎 |
 
@@ -75,7 +75,7 @@ Mỗi bài rèn một nhóm kỹ năng, đi từ trang web tĩnh đơn giản đ
 
 | Bài | Nội dung | Mã nguồn | Xong |
 |:---:|---|:---:|:---:|
-| 18 | Trang bài viết kèm danh sách | [bai18](ex18) | 🔎 |
+| 18 | Trang bài viết kèm danh sách | [bai18](ex18) | ✅ |
 | 19 | Trang giới thiệu địa danh | [bai19](ex19) | 🔎 |
 | 20 | Hiệu ứng ảnh với CSS Filter | [bai20](ex20) | 🔎 |
 | 21 | Bố cục trang 4 vùng | [bai21](ex21) | 🔎 |
@@ -163,8 +163,8 @@ Cài extension **Live Server** trong VS Code, chuột phải `index.html` → **
 
 ## Trạng thái đối chiếu đề
 
-**Bài 25 đã được sửa theo đề LMS cập nhật ngày 10/12/2026:** Bootstrap 6.0.0-alpha.2 qua CDN, JS dạng module, menu Drawer, lưới `row g-7` và `md:col-4`.
+**Bài 15, 18 và 25 đã được đối chiếu trực tiếp với PDF LMS hiện hành.** Bài 15 theo thông số vỏ 320px và kết quả 34px; bài 18 dùng Grid `2fr 1fr`, gap 24px, tiêu đề 30px và drop cap 3rem; bài 25 dùng Bootstrap 6.0.0-alpha.2 qua CDN, module JS, Drawer và Grid theo đề cập nhật ngày 10/12/2026.
 
-Các bài 12–24 và 26–30 hiện được xây dựng theo tài liệu trong ZIP ban đầu. Kết quả kiểm tra chạy trang không xác nhận chúng đáp ứng bản đề LMS mới; cần đối chiếu từng PDF hiện hành trước khi kết luận hoàn tất.
+Các bài khác trong phạm vi 12–30 hiện được xây dựng theo tài liệu trong ZIP ban đầu. Kết quả kiểm tra chạy trang không xác nhận chúng đáp ứng bản đề LMS mới; cần đối chiếu từng PDF hiện hành trước khi kết luận hoàn tất.
 
 Xem [báo cáo đối chiếu](REVIEW.md) và [cấu trúc thư mục](SUBMISSION.md).

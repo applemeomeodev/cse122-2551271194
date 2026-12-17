@@ -1,121 +1,127 @@
-/* Bài 18: Bài viết Bông điên điển. Bố cục responsive, không dùng bảng để dàn trang. */
+/* Bài 18: thông số từ PDF trên LMS, bài báo Grid 2fr : 1fr. */
 :root {
-  --page-background:#fffdf7;
-  --text-color:#161616;
-  --accent-color:#e65100;
-  --panel-border:#2e7d32;
-  --panel-background:#f4fbf4
+  --page-background: #fff;
+  --text-color: #161616;
+  --accent-color: #e65100;
+  --panel-border: #2e7d32;
+  --panel-background: #f4fbf4;
 }
+
 * {
-  box-sizing:border-box
+  box-sizing: border-box;
 }
+
 body {
-  margin:0;
-  background:var(--page-background);
-  font-family:Georgia,'Times New Roman',serif;
-  color:var(--text-color);
-  line-height:1.6
+  margin: 0;
+  background: var(--page-background);
+  color: var(--text-color);
+  font-family: "Times New Roman", Times, serif;
+  font-size: 16px;
+  line-height: 1.6;
 }
-img {
-  max-width:100%;
-  display:block
-}
-h1,h2,p {
-  margin-top:0
-}
+
 .article-page {
-  max-width:1200px;
-  margin:35px auto;
-  padding:0 24px
+  max-width: 1200px;
+  margin: 35px auto;
+  padding: 0 24px;
 }
+
 h1 {
-  font-size:44px;
-  color:var(--accent-color);
-  line-height:1.15;
-  margin-bottom:0
+  margin: 0 0 20px;
+  color: var(--accent-color);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.25;
 }
-.subtitle {
-  font-size:26px;
-  color:var(--accent-color);
-  margin-bottom:22px
+
+h1 span {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
 }
+
 .article-body {
-  display:flow-root;
-  font-size:21px;
-  line-height:1.8
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
 }
-.article-body p {
-  margin-bottom:20px;
-  text-align:justify
+
+.article-copy {
+  min-width: 0;
 }
-.opening::first-letter {
-  float:left;
-  font-size:76px;
-  line-height:.9;
-  font-weight:bold;
-  color:var(--accent-color);
-  padding:9px 10px 0 0
+
+.article-copy p {
+  margin: 0 0 16px;
+  text-align: justify;
 }
+
+.article-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.article-body p:first-of-type::first-letter {
+  float: left;
+  padding: 5px 8px 0 0;
+  color: var(--accent-color);
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 0.9;
+}
+
 .flower {
-  float:right;
-  width:31%;
-  height:auto;
-  max-height:310px;
-  object-fit:cover;
-  border-radius:8px;
-  margin:0 0 20px 30px
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
 }
+
 .flavors {
-  border:2px solid var(--panel-border);
-  background:var(--panel-background);
-  border-radius:9px;
-  padding:20px 25px;
-  margin-top:28px
+  margin-top: 24px;
+  padding: 16px 20px;
+  border: 2px solid var(--panel-border);
+  border-radius: 8px;
+  background: var(--panel-background);
 }
+
 .flavors h2 {
-  color:var(--panel-border);
-  font-style:italic;
-  font-size:26px;
-  margin-bottom:12px
+  margin: 0 0 10px;
+  color: var(--panel-border);
+  font-size: 20px;
+  font-style: italic;
 }
+
 .flavors ul {
-  columns:2;
-  column-gap:50px;
-  margin:0;
-  padding-left:28px;
-  list-style-image:url('../images/icon_list_c.gif');
-  font-size:20px
+  columns: 2;
+  column-gap: 32px;
+  margin: 0;
+  padding-left: 20px;
 }
+
 .flavors li {
-  break-inside:avoid;
-  margin-bottom:5px;
-  padding-left:3px
+  break-inside: avoid;
+  margin-bottom: 4px;
 }
-@media(max-width:650px) {
+
+@media (max-width: 650px) {
   .article-page {
-    margin:24px auto;
-    padding:0 18px
+    margin: 24px auto;
+    padding: 0 18px;
   }
-  h1 {
-    font-size:36px
-  }
+
   .article-body {
-    font-size:18px
+    grid-template-columns: 1fr;
   }
+
   .flower {
-    float:none;
-    width:100%;
-    max-height:280px;
-    margin:0 0 20px
+    max-width: 360px;
   }
+
   .flavors {
-    padding:18px
+    padding: 16px;
   }
+
   .flavors ul {
-    columns:1;
-    font-size:18px
-  }
-  .subtitle {
-    font-size:23px
+    columns: 1;
   }
 }
