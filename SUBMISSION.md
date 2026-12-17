@@ -1,6 +1,6 @@
 # Bài thực hành 12–30
 
-19 bài được đặt riêng trong `ex12/` đến `ex30/`. Mỗi bài mở trực tiếp qua `exN/index.html`, hoặc chạy bằng Live Server trong VS Code. Mục lục ở `index.html` tại gốc repository liên kết đủ 30 bài.
+19 bài được đặt riêng trong `ex12/` đến `ex30/`. Bài 25 đã đối chiếu đề LMS cập nhật; các bài còn lại trong phạm vi này đang chờ đối chiếu PDF LMS hiện hành. Bài 25 theo cấu trúc riêng trong đề LMS: index.html, css/style.css và images/; JavaScript chỉ nạp bundle qua CDN nên không có js/script.js riêng. Mỗi bài mở trực tiếp qua `exN/index.html`, hoặc chạy bằng Live Server trong VS Code. Mục lục ở `index.html` tại gốc repository liên kết đủ 30 bài.
 
 ## Cấu trúc bắt buộc
 
@@ -18,7 +18,7 @@ exN/
 - Không có `images/`: bài **15, 16, 17, 22, 24, 26, 29, 30**.
 - HTML khai báo `lang="vi"`, UTF-8 và viewport. CSS và JavaScript được tách riêng; không dùng bảng để dàn trang. Bảng ở bài 29 dùng để trình bày dữ liệu sinh viên.
 - Đường dẫn HTML là tương đối: `css/style.css`, `js/script.js`, `images/ten-anh`. Ảnh nền trong CSS được tham chiếu bằng `../images/ten-anh` vì tính từ vị trí file CSS.
-- Bài **25–30** dùng **Bootstrap 5.3.3 qua CDN jsDelivr**, gồm CSS và `bootstrap.bundle.min.js`. Cần có Internet để tải thư viện. Bài 12–24 không dùng Bootstrap.
+- Bài **25** dùng **Bootstrap 6.0.0-alpha.2 qua CDN**, JS bundle dạng module, theo đề LMS cập nhật ngày 10/12/2026. Bài **26–30** hiện vẫn dùng Bootstrap 5.3.3 theo ZIP cũ và cần đối chiếu PDF LMS mới. Cần Internet để tải thư viện. Bài 12–24 không dùng Bootstrap.
 - Dữ liệu tài khoản, đăng ký CLB, đặt tour, danh sách sinh viên và thống kê là dữ liệu minh họa trong trình duyệt. Không có máy chủ tiếp nhận đăng ký hoặc dịch vụ đặt chỗ.
 
 ## Đối chiếu yêu cầu từng bài
@@ -38,7 +38,7 @@ exN/
 | 22 | Nút gạt Sáng/Tối thêm/bỏ `.toi` trên body. Màu khai báo bằng biến trong `:root`, ghi đè trong `.toi`; chuyển màu bằng transition. |
 | 23 | Lưới sáu ảnh, bo góc và bóng; hover/focus phóng ảnh 1.12 lần và hiện tên với gradient đen mờ; transition 0.4 giây. Trên điện thoại hiển thị tên ảnh sẵn. |
 | 24 | Ba gói Starter/Pro/Team, nhãn, tên, giá, quyền lợi và nút đăng ký; gói Pro nổi bật bằng viền, vị trí và bóng. |
-| 25 | Navbar `bg-primary`, brand CSE.TLU Travel, menu thu gọn hamburger; hero và nút đặt tour; ba card `col-md-4`, `g-4`, `h-100 shadow-sm`; footer. |
+| 25 | Theo đề LMS Bootstrap 6: navbar lg:navbar-expand, data-bs-theme="dark", Drawer bên phải và ba mục menu; Hero căn trái; row g-7, md:col-4, card h-100 shadow-sm; ảnh 180px; footer nền đen, chữ © 2026 CSE.TLU - Bootstrap 6. |
 | 26 | Form CLB trong card, header `bg-success`; `row g-3`, `col-md-6`/`col-12`, `form-control`, `form-select`, radio, checkbox; `required` kiểm tra hợp lệ; Nhập lại và Đăng ký. |
 | 27 | Ba card Sơn Đoòng/ĐBSCL/Phong Nha, `col-sm-6 col-lg-4`, `h-100`, `mt-auto`; Chi tiết mở modal tương ứng; Đóng/Đặt ngay; accordion mở một mục nhờ `data-bs-parent`. |
 | 28 | Carousel ba ảnh cao 340px, caption, prev/next, indicators, tự chạy; ba tab Giới thiệu/Lịch trình/Chi phí đổi nội dung không tải lại trang. Có nút tạm dừng/tiếp tục trình chiếu. |

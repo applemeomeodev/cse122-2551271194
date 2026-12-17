@@ -1,6 +1,19 @@
 # Rà soát mã nguồn bài 12–30
 
-Đối chiếu từng đề trong bộ tài liệu và ảnh `DE_BAI_ANH/BaiNN.png`. Bài 12–24 dùng HTML/CSS/JavaScript thuần. Bài 25–30 nạp Bootstrap 5.3.3 qua CDN.
+**Phạm vi đã xác nhận theo đề LMS hiện hành: bài 25.** Bài này đã chuyển sang Bootstrap 6.0.0-alpha.2 theo đề cập nhật ngày 10/12/2026 được cung cấp.
+
+Các ghi nhận bài 12–24 và 26–30 bên dưới dựa trên PDF ZIP ban đầu và kiểm tra chạy trang. Chúng chưa được đối chiếu với PDF LMS hiện hành; các kết quả này không bảo đảm điểm chấm và không đủ để kết luận đã đúng bản đề đang được chấm.
+
+## Bài 25 — bản đề LMS ngày 10/12/2026
+
+- Nạp CSS Bootstrap 6.0.0-alpha.2 qua CDN; JS bundle có `type="module"`.
+- Navbar `lg:navbar-expand`, `data-bs-theme="dark"`, Drawer bên phải và ba mục menu. Thu gọn dưới 1024px.
+- Hero căn trái, tiêu đề và mô tả đúng đề; lưới `row g-7` và ba cột `md:col-4` từ 768px.
+- Card `h-100 shadow-sm`, ảnh cao 180px, tên/mô tả/nút và footer theo đề mới.
+- Đã kiểm tra tải CDN thật, Drawer mở/đóng bằng chuột, chạm và Escape; bố cục ở 320, 390, 767, 768, 1023, 1024 và 1280px.
+
+## Ghi nhận theo bộ PDF ZIP trước đó
+
 
 ## Các điểm đã hiệu chỉnh sau khi đối chiếu
 
@@ -32,7 +45,7 @@
 | 22 | Biến màu trong :root, ghi đè bằng .toi; thẻ bo góc 10px; chuyển Sáng/Tối và transition cho nền/chữ; mọi mã màu chỉ khai báo trong hai bộ biến này. |
 | 23 | Sáu ảnh, lưới ba cột trên máy tính; bo góc, bóng, zoom 1.12 và lớp phủ tên khi hover/focus; transition 0.4 giây; tên ảnh hiện sẵn trên thiết bị cảm ứng. |
 | 24 | Đủ Starter/Pro/Team với nhãn/tên/giá/quyền lợi/nút; Pro nổi bật bằng viền, bóng và nâng vị trí; ba cột responsive. |
-| 25 | Navbar primary và menu hamburger; hero; ba card col-md-4, g-4, shadow-sm; footer; ảnh và thao tác mở thông tin tour. |
+| 25 | Đã thay bằng bản LMS Bootstrap 6 ở phần trên: Drawer, lg:navbar-expand, row g-7, md:col-4, module JS, ảnh 180px và footer mới. |
 | 26 | Card header success; row g-3 và các cột; form-control, form-select, radio, checkbox, required; đăng ký hợp lệ và nhập lại. |
 | 27 | Ba card col-sm-6 col-lg-4, h-100, mt-auto; từng nút Chi tiết mở đúng modal; đóng modal; accordion chỉ mở một mục. |
 | 28 | Ba slide cao 340px, caption, prev/next, indicators; tự chạy, tạm dừng và tiếp tục; ba tab đổi nội dung không tải lại trang. |

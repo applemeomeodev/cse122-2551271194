@@ -2,7 +2,7 @@
 
 # 🌐 CSE122 · Bài tập thực hành Lập trình Web
 
-**Bộ 30 bài thực hành qua 4 chương: HTML5 → JavaScript → CSS3 → Bootstrap 5**
+**Bộ 30 bài thực hành qua 4 chương: HTML5 → JavaScript → CSS3 → Bootstrap**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -26,7 +26,7 @@ Mỗi bài rèn một nhóm kỹ năng, đi từ trang web tĩnh đơn giản đ
 | 1 | **HTML5 cơ bản** | 1 – 11 | Thẻ ngữ nghĩa, danh sách, bảng, biểu mẫu, `figure`/`figcaption` |
 | 2 | **JavaScript** | 12 – 17 | DOM, sự kiện, `Date`, `setInterval`, kiểm tra biểu mẫu bằng regex |
 | 3 | **CSS3 bố cục & hiệu ứng** | 18 – 24 | Flexbox, Grid, `filter`, biến CSS, `transition`, `hover` |
-| 4 | **Bootstrap 5** | 25 – 30 | Navbar, Card, Modal, Accordion, Carousel, Pagination, Dashboard |
+| 4 | **Bootstrap** | 25 – 30 | Navbar, Card, Modal, Accordion, Carousel, Pagination, Dashboard |
 
 ---
 
@@ -42,7 +42,7 @@ Mỗi bài rèn một nhóm kỹ năng, đi từ trang web tĩnh đơn giản đ
 
 ## 📚 Danh sách bài tập
 
-> Đánh dấu ✅ khi hoàn thành bài.
+> ✅: đã đối chiếu đề LMS hiện hành. 🔎: mã nguồn có sẵn theo PDF ZIP cũ, cần đối chiếu đề LMS hiện hành. ⬜: giữ trạng thái trước đó.
 
 ### Chương 1 · HTML5 cơ bản
 
@@ -64,35 +64,35 @@ Mỗi bài rèn một nhóm kỹ năng, đi từ trang web tĩnh đơn giản đ
 
 | Bài | Nội dung | Mã nguồn | Xong |
 |:---:|---|:---:|:---:|
-| 12 | In lịch | [bai12](ex12) | ✅ |
-| 13 | Đồng hồ số | [bai13](ex13) | ✅ |
-| 14 | Trang 6 kỳ quan thiên nhiên Việt Nam | [bai14](ex14) | ✅ |
-| 15 | Máy tính đơn giản | [bai15](ex15) | ✅ |
-| 16 | Danh sách việc cần làm (To-do) | [bai16](ex16) | ✅ |
-| 17 | Kiểm tra biểu mẫu bằng JavaScript | [bai17](ex17) | ✅ |
+| 12 | In lịch | [bai12](ex12) | 🔎 |
+| 13 | Đồng hồ số | [bai13](ex13) | 🔎 |
+| 14 | Trang 6 kỳ quan thiên nhiên Việt Nam | [bai14](ex14) | 🔎 |
+| 15 | Máy tính đơn giản | [bai15](ex15) | 🔎 |
+| 16 | Danh sách việc cần làm (To-do) | [bai16](ex16) | 🔎 |
+| 17 | Kiểm tra biểu mẫu bằng JavaScript | [bai17](ex17) | 🔎 |
 
 ### Chương 3 · CSS3: Bố cục & hiệu ứng nâng cao
 
 | Bài | Nội dung | Mã nguồn | Xong |
 |:---:|---|:---:|:---:|
-| 18 | Trang bài viết kèm danh sách | [bai18](ex18) | ✅ |
-| 19 | Trang giới thiệu địa danh | [bai19](ex19) | ✅ |
-| 20 | Hiệu ứng ảnh với CSS Filter | [bai20](ex20) | ✅ |
-| 21 | Bố cục trang 4 vùng | [bai21](ex21) | ✅ |
-| 22 | Chế độ Sáng / Tối (CSS Variables + JS) | [bai22](ex22) | ✅ |
-| 23 | Thư viện ảnh hiệu ứng Hover | [bai23](ex23) | ✅ |
-| 24 | Bảng giá 3 gói (Pricing) | [bai24](ex24) | ✅ |
+| 18 | Trang bài viết kèm danh sách | [bai18](ex18) | 🔎 |
+| 19 | Trang giới thiệu địa danh | [bai19](ex19) | 🔎 |
+| 20 | Hiệu ứng ảnh với CSS Filter | [bai20](ex20) | 🔎 |
+| 21 | Bố cục trang 4 vùng | [bai21](ex21) | 🔎 |
+| 22 | Chế độ Sáng / Tối (CSS Variables + JS) | [bai22](ex22) | 🔎 |
+| 23 | Thư viện ảnh hiệu ứng Hover | [bai23](ex23) | 🔎 |
+| 24 | Bảng giá 3 gói (Pricing) | [bai24](ex24) | 🔎 |
 
-### Chương 4 · Bootstrap 5
+### Chương 4 · Bootstrap
 
 | Bài | Nội dung | Mã nguồn | Xong |
 |:---:|---|:---:|:---:|
 | 25 | Trang du lịch với Navbar & Grid | [bai25](ex25) | ✅ |
-| 26 | Form đăng ký với Bootstrap | [bai26](ex26) | ✅ |
-| 27 | Trang sản phẩm với Card, Modal & Accordion | [bai27](ex27) | ✅ |
-| 28 | Carousel & Tabs | [bai28](ex28) | ✅ |
-| 29 | Bảng dữ liệu & Phân trang | [bai29](ex29) | ✅ |
-| 30 | Bảng điều khiển (Dashboard) | [bai30](ex30) | ✅ |
+| 26 | Form đăng ký với Bootstrap | [bai26](ex26) | 🔎 |
+| 27 | Trang sản phẩm với Card, Modal & Accordion | [bai27](ex27) | 🔎 |
+| 28 | Carousel & Tabs | [bai28](ex28) | 🔎 |
+| 29 | Bảng dữ liệu & Phân trang | [bai29](ex29) | 🔎 |
+| 30 | Bảng điều khiển (Dashboard) | [bai30](ex30) | 🔎 |
 
 ---
 
@@ -161,8 +161,10 @@ Cài extension **Live Server** trong VS Code, chuột phải `index.html` → **
 
 </div>
 
-## Bài 12–30 đã hoàn thiện
+## Trạng thái đối chiếu đề
 
-Các bài `ex12/`–`ex30/` đã có mã nguồn, giao diện responsive và tương tác theo đề. Đã kiểm tra trên Chrome ở kích thước 1280×900 và 390×844; kiểm tra đường dẫn tài nguyên và cú pháp JavaScript. Bài 25–30 dùng Bootstrap 5.3.3 qua CDN.
+**Bài 25 đã được sửa theo đề LMS cập nhật ngày 10/12/2026:** Bootstrap 6.0.0-alpha.2 qua CDN, JS dạng module, menu Drawer, lưới `row g-7` và `md:col-4`.
 
-Xem [đối chiếu từng bài, cấu trúc thư mục và quy định nộp video OBS](SUBMISSION.md). Dấu ✅ trong bảng bài tập chỉ xác nhận mã nguồn đã hoàn thiện; video OBS và link YouTube phải được sinh viên tự quay, giải thích và bổ sung khi nộp.
+Các bài 12–24 và 26–30 hiện được xây dựng theo tài liệu trong ZIP ban đầu. Kết quả kiểm tra chạy trang không xác nhận chúng đáp ứng bản đề LMS mới; cần đối chiếu từng PDF hiện hành trước khi kết luận hoàn tất.
+
+Xem [báo cáo đối chiếu](REVIEW.md) và [cấu trúc thư mục](SUBMISSION.md).
