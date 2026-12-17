@@ -109,6 +109,8 @@ section {
 
 .bai-viet__chu {
   flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 /* Tiêu đề bài viết: màu #1668C1, cỡ nhỏ hơn */
@@ -127,8 +129,8 @@ section {
 /* Ảnh minh hoạ: bo góc, cột phải mỗi bài */
 .bai-viet img {
   flex-shrink: 0;
-  width: 96px;
-  height: 80px;
+  width: 140px;
+  height: auto;
   object-fit: cover;
   border-radius: 6px;
 }
@@ -162,8 +164,4 @@ section {
     margin-bottom: 0;
   }
 
-  .bai-viet img {
-    width: 80px;
-    height: 68px;
-  }
 }
