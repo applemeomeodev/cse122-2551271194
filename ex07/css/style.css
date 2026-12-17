@@ -49,11 +49,11 @@ body {
   min-height: 340px;
 }
 
-/* Cột trái nằm cột 1, căn xuống đáy; cột phải nằm cột 2 */
+/* Cột trái chứa ảnh và hai mục đầu; cột phải chứa cách thức nhận giải. */
 .cot-trai {
   grid-column: 1;
   grid-row: 1;
-  align-self: end;
+  align-self: start;
   padding-right: 16px;
 }
 
@@ -110,7 +110,7 @@ ul {
     border-left: none;
   }
 
-  .cot-trai {
+  .cot-phai {
     margin-top: 6px;
     padding-top: 12px;
     border-top: 1px solid #e0e0e0;
