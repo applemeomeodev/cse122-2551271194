@@ -1,13 +1,18 @@
-"use strict";
-const form = document.querySelector('#club-form');
-const status = document.querySelector('#club-status');
+const form = document.querySelector('#frmClb');
+const result = document.querySelector('#ketQua');
+
 form.addEventListener('submit', event => {
   event.preventDefault();
-  // required, type=email và pattern được trình duyệt kiểm tra trước sự kiện submit.
-  if (!form.checkValidity()) { form.reportValidity(); return; }
+  if (!form.checkValidity()) {
+    form.reportValidity();
+    return;
+  }
   const data = new FormData(form);
-  status.textContent = `Thông tin đăng ký hợp lệ: ${data.get('fullName')} – ${data.get('className')} – ${data.get('level')}.`;
-  status.hidden = false;
+  result.textContent = `Đăng ký thành công: ${data.get('fullName')} (${data.get('studentId')} - ${data.get('className')}) | Kỹ năng: ${data.get('kn')}`;
+  result.classList.remove('d-none');
 });
-form.addEventListener('reset', () => { status.hidden = true; status.textContent = ''; });
-form.addEventListener('input', () => { status.hidden = true; });
+
+form.addEventListener('reset', () => {
+  result.classList.add('d-none');
+  result.textContent = '';
+});
