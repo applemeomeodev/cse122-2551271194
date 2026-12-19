@@ -1,12 +1,48 @@
 /* Bài 28 — Carousel scroll-snap và Tab của Bootstrap 6. */
+:root {
+  color-scheme: light;
+  --destination-background: #f6f7f8;
+  --destination-surface: #ffffff;
+  --destination-color: #212529;
+  --destination-border: #d1d5db;
+}
+
+body.bg-1 {
+  background-color: var(--destination-background);
+  color: var(--destination-color);
+}
+
 .container {
   max-width: 900px;
 }
+
 .carousel-item img {
   height: 360px;
   object-fit: cover;
 }
+
 .slide-caption {
   width: max-content;
   max-width: calc(100% - 2rem);
+}
+
+.nav-pills {
+  justify-content: center;
+  align-items: center;
+}
+
+.tab-content.bg-body {
+  background-color: var(--destination-surface);
+  color: var(--destination-color);
+  border-color: var(--destination-border);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --destination-background: #111827;
+    --destination-surface: #1f2937;
+    --destination-color: #f3f4f6;
+    --destination-border: #374151;
+  }
 }
