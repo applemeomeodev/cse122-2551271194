@@ -1,4 +1,41 @@
-/* Bài 26 — bố cục và điều khiển biểu mẫu Bootstrap 6. */
+/* Bài 26 — biểu mẫu Bootstrap 6, giao diện sáng/tối. */
+:root {
+  color-scheme: light;
+  --club-background: #f6f7f8;
+  --club-surface: #ffffff;
+  --club-color: #212529;
+  --club-muted: #6c757d;
+  --club-radio-gap: 1.5rem;
+}
+body.bg-1 {
+  background-color: var(--club-background);
+  color: var(--club-color);
+}
 .club-card {
   max-width: 720px;
+  background-color: var(--club-surface);
+  color: var(--club-color);
+}
+.form-group > .d-flex {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--club-radio-gap);
+}
+.form-control::placeholder {
+  color: var(--club-muted);
+  opacity: 1;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --club-background: #111827;
+    --club-surface: #1f2937;
+    --club-color: #f3f4f6;
+    --club-muted: #cbd5e1;
+  }
+
+  select.form-control {
+    background-image: var(--bs-control-select-bg-dark);
+  }
 }
