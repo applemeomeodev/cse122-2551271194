@@ -1,5 +1,49 @@
-/* Bài 27 — Card, Dialog và Accordion của Bootstrap 6. */
+/* Bài 27 — Card, Dialog và Accordion Bootstrap 6. */
+:root {
+  color-scheme: light;
+  --places-background: #f6f7f8;
+  --places-surface: #ffffff;
+  --places-color: #212529;
+  --places-muted: #6c757d;
+  --places-hover-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+body.bg-1 {
+  background-color: var(--places-background);
+  color: var(--places-color);
+}
+.card,
+.dialog {
+  background-color: var(--places-surface);
+  color: var(--places-color);
+}
+.card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card-text.fg-3 {
+  color: var(--places-muted);
+}
 .card-img-top {
   height: 175px;
   object-fit: cover;
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .card:hover,
+  .card:focus-within {
+    transform: translateY(-4px);
+    box-shadow: var(--places-hover-shadow);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .card {
+    transition: none;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --places-background: #111827;
+    --places-surface: #1f2937;
+    --places-color: #f3f4f6;
+    --places-muted: #cbd5e1;
+  }
 }
