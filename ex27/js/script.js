@@ -1,12 +1,22 @@
-const dialog = document.querySelector('#md');
-const title = document.querySelector('#mdTitle');
-const body = document.querySelector('#mdBody');
-
-function renderPlace(trigger) {
-  title.textContent = trigger.dataset.title;
-  body.textContent = trigger.dataset.info;
+function renderPlace({ title, info }, titleElement, bodyElement) {
+  titleElement.textContent = title;
+  bodyElement.textContent = info;
 }
 
-dialog.addEventListener('show.bs.dialog', event => {
-  if (event.relatedTarget) renderPlace(event.relatedTarget);
-});
+function initializeDetailsDialog() {
+  const dialog = document.querySelector('#md');
+  const titleElement = document.querySelector('#mdTitle');
+  const bodyElement = document.querySelector('#mdBody');
+  if (!dialog || !titleElement || !bodyElement) return;
+
+  dialog.addEventListener('show.bs.dialog', event => {
+    const trigger = event.relatedTarget;
+    if (!(trigger instanceof HTMLElement)) return;
+    renderPlace({
+      title: trigger.dataset.title ?? 'Thông tin địa danh',
+      info: trigger.dataset.info ?? ''
+    }, titleElement, bodyElement);
+  });
+}
+
+initializeDetailsDialog();
