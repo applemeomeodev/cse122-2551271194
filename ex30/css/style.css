@@ -1,24 +1,81 @@
-/* Bài 30 — Dashboard Bootstrap 6; kích thước từ bảng đặc tả. */
+/* Bài 30 — Dashboard Bootstrap 6, giữ đúng kích thước của đề. */
+:root {
+  color-scheme: light;
+  --dashboard-background: #f6f7f8;
+  --dashboard-surface: #ffffff;
+  --dashboard-text: #212529;
+  --dashboard-muted: #6c757d;
+  --dashboard-sidebar: #171b1e;
+  --dashboard-gap: 1rem;
+}
+
+body.bg-1 {
+  background-color: var(--dashboard-background);
+  color: var(--dashboard-text);
+}
+
 .sidebar {
   width: 230px;
+  background-color: var(--dashboard-sidebar);
 }
+
+.sidebar .nav-link {
+  justify-content: flex-start;
+  align-items: center;
+}
+
 main.col {
   min-width: 0;
 }
+
+main > header,
+.list-group-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--dashboard-gap);
+}
+
+.card-body > .fg-3 {
+  color: var(--dashboard-muted);
+}
+
 .progress {
   --bs-progress-height: 6px;
 }
+
 .progress-students { width: 80%; }
 .progress-submitted { width: 75%; }
 .progress-pending { width: 25%; }
 .progress-average { width: 78%; }
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --dashboard-background: #111827;
+    --dashboard-surface: #1f2937;
+    --dashboard-text: #f3f4f6;
+    --dashboard-muted: #cbd5e1;
+    --dashboard-sidebar: #0b1220;
+  }
+
+  .card,
+  .card-header.bg-white,
+  .list-group-item {
+    background-color: var(--dashboard-surface);
+    color: var(--dashboard-text);
+  }
+}
+
 @media (max-width: 767px) {
   .sidebar {
     width: 100%;
   }
+
   main.col {
     flex-basis: 100%;
   }
+
   .list-group-item {
     flex-wrap: wrap;
   }
