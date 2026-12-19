@@ -1,8 +1,50 @@
-/* Bài 29 — bảng dữ liệu và huy hiệu theo đề Bootstrap 6. */
-.table {
-  min-width: 640px;
+/* Bài 29 — bảng dữ liệu Bootstrap 6, hỗ trợ giao diện sáng/tối. */
+:root {
+  color-scheme: light;
+  --results-background: #f6f7f8;
+  --results-surface: #ffffff;
+  --results-color: #212529;
+  --results-gap: 1rem;
+  --results-table-width: 640px;
 }
+
+body.bg-1 {
+  background-color: var(--results-background);
+  color: var(--results-color);
+}
+
+.card {
+  background-color: var(--results-surface);
+  color: var(--results-color);
+}
+
+.card-body > header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--results-gap);
+}
+
+.table {
+  min-width: var(--results-table-width);
+}
+
 .table th,
 .table td {
   white-space: nowrap;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --results-background: #111827;
+    --results-surface: #1f2937;
+    --results-color: #f3f4f6;
+  }
 }
